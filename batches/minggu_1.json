@@ -1,0 +1,291 @@
+﻿[
+  {
+    "outputName": "01_isnin_leopard_cute.mp4",
+    "fps": 30,
+    "theme": "cozy-cute",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "baju-tidur-lingerie-mall/Corak-leopard/universeai-c351bf14.mp4",
+        "startSec": 0.5,
+        "durationSec": 2.6,
+        "zoom": 1.05,
+        "title": "♡ Corak Leopard ♡",
+        "subtitle": "pilihan corak cantik untuk pakai harian",
+        "textTopPercent": 54
+      },
+      {
+        "src": "baju-tidur-lingerie-mall/Corak-leopard/universeai-bef531d4.mp4",
+        "startSec": 3.5,
+        "durationSec": 3.1,
+        "zoom": 1.12,
+        "title": "✦ Cutting longgar ✦",
+        "subtitle": "lengan paras siku, selesa bergerak",
+        "textTopPercent": 21
+      },
+      {
+        "src": "baju-tidur-lingerie-mall/Corak-leopard/universeai-65c53c7e.mp4",
+        "startSec": 5.0,
+        "durationSec": 2.6,
+        "zoom": 1.06,
+        "title": "✿ Kain ringan & sejuk ✿",
+        "subtitle": "selesa dipakai waktu rehat kat rumah",
+        "textTopPercent": 54
+      },
+      {
+        "src": "baju-tidur-lingerie-mall/Corak-leopard/universeai-a0e4b222.mp4",
+        "startSec": 3.0,
+        "durationSec": 3.6,
+        "zoom": 1.04,
+        "title": "✧ Kod Leopard ✧",
+        "subtitle": "boleh tengok di beg kuning",
+        "textTopPercent": 54,
+        "pip": {
+          "src": "baju-tidur-lingerie-mall/Corak-leopard/universeai-65c53c7e.mp4",
+          "startSec": 1.0,
+          "label": "♡ detail kain ♡"
+        }
+      }
+    ]
+  },
+  {
+    "outputName": "02_selasa_wavy_editorial.mp4",
+    "fps": 30,
+    "theme": "girly-editorial",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "baju-tidur-lingerie-mall/corak-wavy/universeai-6ecc2a1d.mp4",
+        "startSec": 0.5,
+        "durationSec": 2.8,
+        "zoom": 1.06,
+        "title": "Corak Wavy Minimal",
+        "subtitle": "gaya ringkas dengan harga mampu milik",
+        "textTopPercent": 22
+      },
+      {
+        "src": "baju-tidur-lingerie-mall/corak-wavy/universeai-8e2683ca.mp4",
+        "startSec": 1.0,
+        "durationSec": 2.8,
+        "zoom": 1.08,
+        "title": "Kain flowy & lembut",
+        "subtitle": "selesa untuk rehat pada waktu malam",
+        "textTopPercent": 54
+      },
+      {
+        "src": "baju-tidur-lingerie-mall/corak-wavy/universeai-fb064f73.mp4",
+        "startSec": 1.0,
+        "durationSec": 3.4,
+        "zoom": 1.04,
+        "title": "Kod Wavy",
+        "subtitle": "cek pilihan di beg kuning",
+        "textTopPercent": 54,
+        "pip": {
+          "src": "baju-tidur-lingerie-mall/corak-wavy/universeai-c351bf14.mp4",
+          "startSec": 1.0,
+          "label": "corak lain"
+        }
+      }
+    ]
+  },
+  {
+    "outputName": "03_rabu_love_cute.mp4",
+    "fps": 30,
+    "theme": "cozy-cute",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "baju-tidur-lingerie-mall/corak-love/universeai-c351bf14.mp4",
+        "startSec": 1.0,
+        "durationSec": 2.5,
+        "zoom": 1.05,
+        "title": "♡ Baju tidur comel ♡",
+        "subtitle": "corak love lembut sedap mata memandang",
+        "textTopPercent": 54
+      },
+      {
+        "src": "baju-tidur-lingerie-mall/corak-love/universeai-bc9b55f9.mp4",
+        "startSec": 0.5,
+        "durationSec": 3.2,
+        "zoom": 1.07,
+        "title": "✿ Ringan & selesa ✿",
+        "subtitle": "sesuai pakai santai di rumah",
+        "textTopPercent": 22
+      },
+      {
+        "src": "baju-tidur-lingerie-mall/corak-love/universeai-cdd016cb.mp4",
+        "startSec": 0.5,
+        "durationSec": 3.5,
+        "zoom": 1.04,
+        "title": "✧ Kod Love ✧",
+        "subtitle": "lihat detail penuh di beg kuning",
+        "textTopPercent": 54,
+        "pip": {
+          "src": "baju-tidur-lingerie-mall/corak-love/universeai-bc9b55f9.mp4",
+          "startSec": 2.0,
+          "label": "♡ comel kan ♡"
+        }
+      }
+    ]
+  },
+  {
+    "outputName": "04_khamis_heart_flash.mp4",
+    "fps": 30,
+    "theme": "flash-deal",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "baju-tidur-lingerie-mall/corak-heart/universeai-c351bf14.mp4",
+        "startSec": 0.5,
+        "durationSec": 2.6,
+        "zoom": 1.06,
+        "title": "✦ Corak Heart ✦",
+        "subtitle": "antara corak kegemaran untuk pakai harian",
+        "textTopPercent": 54
+      },
+      {
+        "src": "baju-tidur-lingerie-mall/corak-heart/universeai-5acf8eb6.mp4",
+        "startSec": 0.5,
+        "durationSec": 3.4,
+        "zoom": 1.08,
+        "title": "♡ Cutting selesa ♡",
+        "subtitle": "kain ringan, sesuai dengan cuaca kita",
+        "textTopPercent": 22
+      },
+      {
+        "src": "baju-tidur-lingerie-mall/corak-heart/universeai-5acf8eb6.mp4",
+        "startSec": 3.5,
+        "durationSec": 3.2,
+        "zoom": 1.04,
+        "title": "✧ Kod Heart ✧",
+        "subtitle": "cek harga terkini di beg kuning",
+        "textTopPercent": 54,
+        "pip": {
+          "src": "baju-tidur-lingerie-mall/corak-heart/universeai-c351bf14.mp4",
+          "startSec": 1.5,
+          "label": "pilihan corak"
+        }
+      }
+    ]
+  },
+  {
+    "outputName": "05_jumaat_leopard_editorial.mp4",
+    "fps": 30,
+    "theme": "girly-editorial",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "baju-tidur-lingerie-mall/Corak-leopard/universeai-bef531d4.mp4",
+        "startSec": 1.8,
+        "durationSec": 2.8,
+        "zoom": 1.08,
+        "title": "Sleepwear Aesthetic",
+        "subtitle": "pakai kat rumah pun nampak kemas",
+        "textTopPercent": 21
+      },
+      {
+        "src": "baju-tidur-lingerie-mall/Corak-leopard/universeai-65c53c7e.mp4",
+        "startSec": 1.0,
+        "durationSec": 2.5,
+        "zoom": 1.05,
+        "title": "Material lembut",
+        "subtitle": "ringan & flowy untuk waktu rehat",
+        "textTopPercent": 54
+      },
+      {
+        "src": "baju-tidur-lingerie-mall/Corak-leopard/universeai-a0e4b222.mp4",
+        "startSec": 3.0,
+        "durationSec": 3.5,
+        "zoom": 1.04,
+        "title": "Kod Leopard",
+        "subtitle": "tekan beg kuning untuk lihat saiz",
+        "textTopPercent": 54,
+        "pip": {
+          "src": "baju-tidur-lingerie-mall/Corak-leopard/universeai-c351bf14.mp4",
+          "startSec": 1.0,
+          "label": "corak lain"
+        }
+      }
+    ]
+  },
+  {
+    "outputName": "06_sabtu_wavy_flash.mp4",
+    "fps": 30,
+    "theme": "flash-deal",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "baju-tidur-lingerie-mall/corak-wavy/universeai-c351bf14.mp4",
+        "startSec": 0.5,
+        "durationSec": 2.5,
+        "zoom": 1.05,
+        "title": "✦ Set Baju Tidur ✦",
+        "subtitle": "pilihan corak cantik & harga mampu milik",
+        "textTopPercent": 54
+      },
+      {
+        "src": "baju-tidur-lingerie-mall/corak-wavy/universeai-fb064f73.mp4",
+        "startSec": 0.5,
+        "durationSec": 3.0,
+        "zoom": 1.08,
+        "title": "♡ Corak Wavy ♡",
+        "subtitle": "warna neutral, nampak kemas dipakai",
+        "textTopPercent": 22
+      },
+      {
+        "src": "baju-tidur-lingerie-mall/corak-wavy/universeai-6ecc2a1d.mp4",
+        "startSec": 1.5,
+        "durationSec": 3.4,
+        "zoom": 1.04,
+        "title": "✧ Kod Wavy ✧",
+        "subtitle": "cek harga & saiz di beg kuning",
+        "textTopPercent": 54,
+        "pip": {
+          "src": "baju-tidur-lingerie-mall/corak-wavy/universeai-8e2683ca.mp4",
+          "startSec": 1.0,
+          "label": "detail kain"
+        }
+      }
+    ]
+  },
+  {
+    "outputName": "07_ahad_love_editorial.mp4",
+    "fps": 30,
+    "theme": "girly-editorial",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "baju-tidur-lingerie-mall/corak-love/universeai-cdd016cb.mp4",
+        "startSec": 0.5,
+        "durationSec": 2.8,
+        "zoom": 1.06,
+        "title": "Cozy Sunday",
+        "subtitle": "baju tidur selesa untuk pakai harian",
+        "textTopPercent": 22
+      },
+      {
+        "src": "baju-tidur-lingerie-mall/corak-love/universeai-bc9b55f9.mp4",
+        "startSec": 1.0,
+        "durationSec": 2.8,
+        "zoom": 1.07,
+        "title": "Cutting longgar",
+        "subtitle": "kain ringan & selesa bergerak",
+        "textTopPercent": 54
+      },
+      {
+        "src": "baju-tidur-lingerie-mall/corak-love/universeai-cdd016cb.mp4",
+        "startSec": 2.5,
+        "durationSec": 3.4,
+        "zoom": 1.04,
+        "title": "Kod Love",
+        "subtitle": "dapatkan di beg kuning",
+        "textTopPercent": 54,
+        "pip": {
+          "src": "baju-tidur-lingerie-mall/corak-love/universeai-c351bf14.mp4",
+          "startSec": 0.5,
+          "label": "corak lain"
+        }
+      }
+    ]
+  }
+]

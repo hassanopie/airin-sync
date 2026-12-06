@@ -1,0 +1,79 @@
+﻿[
+  {
+    "outputName": "test_vfx_demo.mp4",
+    "fps": 30,
+    "theme": "girly-editorial",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "baju-tidur-lingerie-mall/Corak-leopard/universeai-c351bf14.mp4",
+        "startSec": 0.5,
+        "durationSec": 2.4,
+        "zoom": 1.06,
+        "playbackRate": 1.15,
+        "textEffect": "blur-in",
+        "title": "Sleepwear Aesthetic",
+        "subtitle": "pilihan corak cantik untuk pakai harian",
+        "textTopPercent": 46
+      },
+      {
+        "src": "baju-tidur-lingerie-mall/Corak-leopard/universeai-bef531d4.mp4",
+        "startSec": 3.5,
+        "durationSec": 3.2,
+        "zoom": 1.08,
+        "playbackRate": 0.8,
+        "textEffect": "blur-in",
+        "title": "Kain ringan & flowy",
+        "subtitle": "selesa bergerak waktu rehat kat rumah",
+        "textTopPercent": 21,
+        "callouts": [
+          {
+            "text": "lengan paras siku",
+            "topPercent": 30,
+            "leftPercent": 4,
+            "pointRight": true,
+            "startSec": 0.2,
+            "endSec": 1.5
+          },
+          {
+            "text": "cutting longgar",
+            "topPercent": 50,
+            "leftPercent": 4,
+            "pointRight": true,
+            "startSec": 1.6,
+            "endSec": 3.0
+          }
+        ]
+      },
+      {
+        "src": "baju-tidur-lingerie-mall/Corak-leopard/universeai-65c53c7e.mp4",
+        "startSec": 4.5,
+        "durationSec": 2.6,
+        "zoom": 1.04,
+        "splitSrc": "baju-tidur-lingerie-mall/corak-wavy/universeai-6ecc2a1d.mp4",
+        "splitStartSec": 0.8,
+        "splitLabelA": "A · Leopard",
+        "splitLabelB": "B · Wavy",
+        "textEffect": "pop",
+        "title": "Korang team mana?",
+        "subtitle": "komen A atau B dekat bawah",
+        "textTopPercent": 45
+      },
+      {
+        "src": "baju-tidur-lingerie-mall/Corak-leopard/universeai-a0e4b222.mp4",
+        "startSec": 3.0,
+        "durationSec": 3.2,
+        "zoom": 1.04,
+        "textEffect": "blur-in",
+        "title": "Cek di beg kuning",
+        "subtitle": "lihat pilihan corak & saiz terkini",
+        "textTopPercent": 48,
+        "pip": {
+          "src": "baju-tidur-lingerie-mall/Corak-leopard/universeai-65c53c7e.mp4",
+          "startSec": 1.0,
+          "label": "detail kain"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,280 @@
+﻿[
+  {
+    "outputName": "missy-riblace-01-isnin.mp4",
+    "fps": 30,
+    "theme": "cozy-cute",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "missy-pyjamas-nightdress/purple/universeai-794adbc9.mp4",
+        "startSec": 0.0,
+        "durationSec": 3.0,
+        "zoom": 1.03,
+        "title": "Baju tidur warna lembut ♡",
+        "subtitle": "Banyak pilihan warna lawa",
+        "textTopPercent": 22
+      },
+      {
+        "src": "missy-pyjamas-nightdress/purple/universeai-0dff2f48.mp4",
+        "startSec": 0.5,
+        "durationSec": 3.0,
+        "zoom": 1.03,
+        "title": "Potongan mini kemas",
+        "subtitle": "Lace sedondon & 2 butang",
+        "textTopPercent": 22
+      },
+      {
+        "src": "missy-pyjamas-nightdress/purple/universeai-4326966b.mp4",
+        "startSec": 0.5,
+        "durationSec": 3.0,
+        "zoom": 1.04,
+        "title": "Kain ribbed memeri ✿",
+        "subtitle": "Rasa lembut & selesa pakai",
+        "textTopPercent": 22
+      },
+      {
+        "src": "missy-pyjamas-nightdress/purple/universeai-49d7a2b4.mp4",
+        "startSec": 1.5,
+        "durationSec": 2.5,
+        "zoom": 1.02,
+        "title": "Harga mampu milik",
+        "subtitle": "Cek detail dekat beg kuning ✦",
+        "textTopPercent": 54
+      }
+    ]
+  },
+  {
+    "outputName": "missy-riblace-02-selasa.mp4",
+    "fps": 30,
+    "theme": "girly-editorial",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "missy-pyjamas-nightdress/sagegreen/universeai-1751a079.mp4",
+        "startSec": 1.5,
+        "durationSec": 3.5,
+        "zoom": 1.03,
+        "title": "Cutting kemas ikut badan ✦",
+        "subtitle": "Kain ribbed lembut & memeri",
+        "textTopPercent": 22
+      },
+      {
+        "src": "missy-pyjamas-nightdress/redwine/universeai-2d533e64.mp4",
+        "startSec": 0.0,
+        "durationSec": 3.0,
+        "zoom": 1.02,
+        "title": "Lapis dengan cardigan",
+        "subtitle": "Nampak sopan & selesa ♡",
+        "textTopPercent": 54,
+        "pip": {
+          "src": "missy-pyjamas-nightdress/purple/universeai-4326966b.mp4",
+          "startSec": 8.5,
+          "label": "kain memeri ♡"
+        }
+      },
+      {
+        "src": "missy-pyjamas-nightdress/redwine/universeai-fe2cfc51.mp4",
+        "startSec": 0.5,
+        "durationSec": 4.0,
+        "zoom": 1.03,
+        "title": "Berbaloi buat tukar ganti",
+        "subtitle": "Cek warna dekat beg kuning ✧",
+        "textTopPercent": 54
+      }
+    ]
+  },
+  {
+    "outputName": "missy-riblace-03-rabu.mp4",
+    "fps": 30,
+    "theme": "cozy-cute",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "missy-pyjamas-nightdress/purple/universeai-3840deec.mp4",
+        "startSec": 0.5,
+        "durationSec": 2.8,
+        "zoom": 1.03,
+        "title": "Tips nampak kemas di rumah ✿",
+        "subtitle": "Pilih baju tidur yang selesa",
+        "textTopPercent": 22
+      },
+      {
+        "src": "missy-pyjamas-nightdress/purple/universeai-49d7a2b4.mp4",
+        "startSec": 8.0,
+        "durationSec": 3.0,
+        "zoom": 1.02,
+        "title": "Depan suami pun comel ♡",
+        "subtitle": "Ringan & sedap buat tidur",
+        "textTopPercent": 54
+      },
+      {
+        "src": "missy-pyjamas-nightdress/purple/universeai-4326966b.mp4",
+        "startSec": 8.5,
+        "durationSec": 3.0,
+        "zoom": 1.04,
+        "title": "Lace lembut & kemas",
+        "subtitle": "Kain ribbed jenis ringan",
+        "textTopPercent": 54
+      },
+      {
+        "src": "missy-pyjamas-nightdress/purple/universeai-0dff2f48.mp4",
+        "startSec": 6.0,
+        "durationSec": 2.2,
+        "zoom": 1.03,
+        "title": "Link ada dekat beg kuning",
+        "subtitle": "Boleh pilih warna kegemaran ✦",
+        "textTopPercent": 54
+      }
+    ]
+  },
+  {
+    "outputName": "missy-riblace-04-khamis.mp4",
+    "fps": 30,
+    "theme": "flash-deal",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "missy-pyjamas-nightdress/purple/universeai-3840deec.mp4",
+        "startSec": 5.5,
+        "durationSec": 3.0,
+        "zoom": 1.03,
+        "title": "Antara baju tidur ramai suka ✧",
+        "subtitle": "Design simple tapi cantik",
+        "textTopPercent": 22
+      },
+      {
+        "src": "missy-pyjamas-nightdress/purple/universeai-794adbc9.mp4",
+        "startSec": 5.5,
+        "durationSec": 3.0,
+        "zoom": 1.03,
+        "title": "Pilihan warna menarik",
+        "subtitle": "Purple, Sage, Wine, Black",
+        "textTopPercent": 22
+      },
+      {
+        "src": "missy-pyjamas-nightdress/redwine/universeai-2d533e64.mp4",
+        "startSec": 6.5,
+        "durationSec": 3.8,
+        "zoom": 1.02,
+        "title": "Cek harga terkini",
+        "subtitle": "Terus tekan beg kuning ♡",
+        "textTopPercent": 54,
+        "pip": {
+          "src": "missy-pyjamas-nightdress/purple/universeai-4326966b.mp4",
+          "startSec": 0.5,
+          "label": "ribbed lembut"
+        }
+      }
+    ]
+  },
+  {
+    "outputName": "missy-riblace-05-jumaat.mp4",
+    "fps": 30,
+    "theme": "girly-editorial",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "missy-pyjamas-nightdress/purple/universeai-4326966b.mp4",
+        "startSec": 0.5,
+        "durationSec": 3.0,
+        "zoom": 1.04,
+        "title": "Tengok tekstur kain dia ✿",
+        "subtitle": "Ribbed lembut & memeri",
+        "textTopPercent": 22
+      },
+      {
+        "src": "missy-pyjamas-nightdress/redwine/universeai-fe2cfc51.mp4",
+        "startSec": 4.5,
+        "durationSec": 3.2,
+        "zoom": 1.03,
+        "title": "Perincian lace kemas",
+        "subtitle": "Sedondon dari tali ke bawah",
+        "textTopPercent": 54
+      },
+      {
+        "src": "missy-pyjamas-nightdress/sagegreen/universeai-1751a079.mp4",
+        "startSec": 8.0,
+        "durationSec": 4.0,
+        "zoom": 1.03,
+        "title": "Selesa pakai waktu malam",
+        "subtitle": "Detail dekat beg kuning ✦",
+        "textTopPercent": 54
+      }
+    ]
+  },
+  {
+    "outputName": "missy-riblace-06-sabtu.mp4",
+    "fps": 30,
+    "theme": "flash-deal",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "missy-pyjamas-nightdress/redwine/universeai-fe2cfc51.mp4",
+        "startSec": 0.5,
+        "durationSec": 3.0,
+        "zoom": 1.03,
+        "title": "Baju tidur vibes kemas ✦",
+        "subtitle": "Harga sangat berpatutan",
+        "textTopPercent": 22
+      },
+      {
+        "src": "missy-pyjamas-nightdress/black/universeai-9e944772.mp4",
+        "startSec": 0.0,
+        "durationSec": 3.2,
+        "zoom": 1.02,
+        "title": "Self-reward hujung minggu ♡",
+        "subtitle": "Warna hitam nampak elegan",
+        "textTopPercent": 54
+      },
+      {
+        "src": "missy-pyjamas-nightdress/black/universeai-9e944772.mp4",
+        "startSec": 5.5,
+        "durationSec": 4.0,
+        "zoom": 1.03,
+        "title": "Boleh cek saiz & warna",
+        "subtitle": "Klik beg kuning di bawah ✧",
+        "textTopPercent": 54,
+        "pip": {
+          "src": "missy-pyjamas-nightdress/purple/universeai-4326966b.mp4",
+          "startSec": 8.5,
+          "label": "kain lembut ♡"
+        }
+      }
+    ]
+  },
+  {
+    "outputName": "missy-riblace-07-ahad.mp4",
+    "fps": 30,
+    "theme": "girly-editorial",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "missy-pyjamas-nightdress/dustyrose/universeai-76e419d1.mp4",
+        "startSec": 3.0,
+        "durationSec": 3.5,
+        "zoom": 1.03,
+        "title": "Team Dusty Pink atau Blue? ✿",
+        "subtitle": "Dua-dua warna lembut sangat",
+        "textTopPercent": 22
+      },
+      {
+        "src": "missy-pyjamas-nightdress/dustyrose/universeai-76e419d1.mp4",
+        "startSec": 7.5,
+        "durationSec": 3.3,
+        "zoom": 1.03,
+        "title": "Lace & butang kemas",
+        "subtitle": "Senang nak pilih ikut mood",
+        "textTopPercent": 22
+      },
+      {
+        "src": "missy-pyjamas-nightdress/purple/universeai-49d7a2b4.mp4",
+        "startSec": 1.5,
+        "durationSec": 3.5,
+        "zoom": 1.02,
+        "title": "Komen warna fav korang ♡",
+        "subtitle": "Link dekat beg kuning ✦",
+        "textTopPercent": 54
+      }
+    ]
+  }
+]
