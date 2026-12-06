@@ -4,16 +4,16 @@
   "transitionFrames": 6,
   "beats": [
     {
-      "src": "universeai-c351bf14.mp4",
+      "src": "baju-tidur-lingerie-mall/Corak-leopard/universeai-c351bf14.mp4",
       "startSec": 0.5,
       "durationSec": 2.6,
       "zoom": 1.05,
-      "title": "♡ RM12.99 je?! ♡",
-      "subtitle": "corak leopard ni paling laju habis",
-      "textTopPercent": 54
+      "title": "♡ Corak Leopard ♡",
+      "subtitle": "pilihan corak cantik untuk pakai harian",
+      "textTopPercent": 46
     },
     {
-      "src": "universeai-bef531d4.mp4",
+      "src": "baju-tidur-lingerie-mall/Corak-leopard/universeai-bef531d4.mp4",
       "startSec": 3.5,
       "durationSec": 3.1,
       "zoom": 1.12,
@@ -22,24 +22,24 @@
       "textTopPercent": 21
     },
     {
-      "src": "universeai-65c53c7e.mp4",
+      "src": "baju-tidur-lingerie-mall/Corak-leopard/universeai-65c53c7e.mp4",
       "startSec": 5.0,
       "durationSec": 2.6,
       "zoom": 1.06,
       "title": "✿ Kain ringan & sejuk ✿",
-      "subtitle": "tak melekat langsung kat badan",
-      "textTopPercent": 54
+      "subtitle": "selesa dipakai waktu rehat kat rumah",
+      "textTopPercent": 46
     },
     {
-      "src": "universeai-a0e4b222.mp4",
+      "src": "baju-tidur-lingerie-mall/Corak-leopard/universeai-a0e4b222.mp4",
       "startSec": 3.0,
       "durationSec": 3.6,
       "zoom": 1.04,
       "title": "✧ Kod Leopard ✧",
-      "subtitle": "cek beg kuning sebelum sold out",
-      "textTopPercent": 54,
+      "subtitle": "cek pilihan corak di beg kuning",
+      "textTopPercent": 46,
       "pip": {
-        "src": "universeai-65c53c7e.mp4",
+        "src": "baju-tidur-lingerie-mall/Corak-leopard/universeai-65c53c7e.mp4",
         "startSec": 1.0,
         "label": "♡ detail kain ♡"
       }

@@ -1,0 +1,272 @@
+[
+  {
+    "outputName": "01_isnin_pj005_variety_hero.mp4",
+    "theme": "cozy-cute",
+    "beats": [
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-7507beed.mp4",
+        "startSec": 1.8,
+        "durationSec": 3.2,
+        "playbackRate": 1.15,
+        "textEffect": "pop",
+        "title": "5 pilihan warna satin ♡",
+        "subtitle": "tengok mana satu masuk jiwa",
+        "textTopPercent": 42
+      },
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-ece5a6c9.mp4",
+        "startSec": 2.5,
+        "durationSec": 3.5,
+        "textEffect": "pop",
+        "title": "Dark Blue pilihan ramai ✦",
+        "subtitle": "jalur satin kemas, lengan pendek",
+        "textTopPercent": 45
+      },
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-b57eef1c.mp4",
+        "startSec": 0.5,
+        "durationSec": 3.8,
+        "textEffect": "pop",
+        "title": "Selesa pakai santai di rumah ✿",
+        "subtitle": "cek pilihan warna di beg kuning",
+        "textTopPercent": 46
+      }
+    ]
+  },
+  {
+    "outputName": "02_selasa_pj005_fit_cutting.mp4",
+    "theme": "girly-editorial",
+    "beats": [
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-233ec7c6.mp4",
+        "startSec": 2.0,
+        "durationSec": 4.0,
+        "playbackRate": 0.8,
+        "textEffect": "blur-in",
+        "title": "Cutting longgar, selesa bergerak ✧",
+        "subtitle": "saiz L hingga 4XL (40-80kg)",
+        "textTopPercent": 18,
+        "callouts": [
+          {
+            "text": "Lengan luas & selesa",
+            "topPercent": 28,
+            "leftPercent": 4,
+            "pointRight": true,
+            "startSec": 0.4,
+            "endSec": 1.8
+          },
+          {
+            "text": "Cutting longgar L-4XL",
+            "topPercent": 52,
+            "leftPercent": 4,
+            "pointRight": true,
+            "startSec": 1.8,
+            "endSec": 3.3
+          }
+        ]
+      },
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-3fe9c38a.mp4",
+        "startSec": 0.0,
+        "durationSec": 3.5,
+        "textEffect": "blur-in",
+        "title": "Kain satin ringan & beralun ♡",
+        "subtitle": "tak rasa rimas bila baring",
+        "textTopPercent": 44
+      },
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-b57eef1c.mp4",
+        "startSec": 6.5,
+        "durationSec": 3.5,
+        "textEffect": "blur-in",
+        "title": "Cek saiz terkini di beg kuning ✿",
+        "subtitle": "pilih ikut keselesaan sendiri",
+        "textTopPercent": 46
+      }
+    ]
+  },
+  {
+    "outputName": "03_rabu_pj005_realtalk_cozy.mp4",
+    "theme": "cozy-cute",
+    "beats": [
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-8cd71a3a.mp4",
+        "startSec": 0.5,
+        "durationSec": 3.5,
+        "textEffect": "pop",
+        "title": "Duduk rumah pun nak rasa kemas ♡",
+        "subtitle": "baju tidur cantik, mood pun tenang",
+        "textTopPercent": 44
+      },
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-3306091a.mp4",
+        "startSec": 0.0,
+        "durationSec": 3.5,
+        "textEffect": "pop",
+        "title": "Luxe Pink ni nampak lembut ✿",
+        "subtitle": "sesuai untuk vibe pagi santai",
+        "textTopPercent": 46
+      },
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-b57eef1c.mp4",
+        "startSec": 0.5,
+        "durationSec": 4.0,
+        "textEffect": "pop",
+        "title": "Harga mampu milik di beg kuning ✦",
+        "subtitle": "boleh simpan buat tukar-tukar",
+        "textTopPercent": 46,
+        "pip": {
+          "src": "missy-pyjamas-bajutidursatin/universeai-3fe9c38a.mp4",
+          "startSec": 0.0,
+          "label": "kain lembut ♡"
+        }
+      }
+    ]
+  },
+  {
+    "outputName": "04_khamis_pj005_split_blue_emerald.mp4",
+    "theme": "flash-deal",
+    "beats": [
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-b57eef1c.mp4",
+        "startSec": 0.5,
+        "durationSec": 4.0,
+        "splitSrc": "missy-pyjamas-bajutidursatin/universeai-bd3d5430.mp4",
+        "splitStartSec": 6.5,
+        "splitLabelA": "Dark Blue",
+        "splitLabelB": "Emerald",
+        "textEffect": "pop",
+        "title": "Team Dark Blue atau Emerald? ✦",
+        "subtitle": "komen pilihan korang di bawah",
+        "textTopPercent": 44
+      },
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-bd3d5430.mp4",
+        "startSec": 1.5,
+        "durationSec": 3.5,
+        "textEffect": "pop",
+        "title": "Emerald Green ni naik seri ♡",
+        "subtitle": "kilauan satin lembut & kemas",
+        "textTopPercent": 46
+      },
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-7507beed.mp4",
+        "startSec": 10.5,
+        "durationSec": 3.0,
+        "textEffect": "pop",
+        "title": "Semua 5 warna ada di beg kuning ✿",
+        "subtitle": "cek harga terkini sekarang",
+        "textTopPercent": 45
+      }
+    ]
+  },
+  {
+    "outputName": "05_jumaat_pj005_macro_fabric.mp4",
+    "theme": "girly-editorial",
+    "beats": [
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-3fe9c38a.mp4",
+        "startSec": 5.5,
+        "durationSec": 3.5,
+        "playbackRate": 0.8,
+        "textEffect": "blur-in",
+        "title": "Tengok alunan kain satin ni ✧",
+        "subtitle": "ringan, lembut & licin disentuh",
+        "textTopPercent": 44
+      },
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-ece5a6c9.mp4",
+        "startSec": 0.5,
+        "durationSec": 3.5,
+        "textEffect": "blur-in",
+        "title": "Jalur menegak nampak eksklusif ♡",
+        "subtitle": "butang tonal & poket dada kemas",
+        "textTopPercent": 45
+      },
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-bd3d5430.mp4",
+        "startSec": 1.5,
+        "durationSec": 3.5,
+        "textEffect": "blur-in",
+        "title": "Sesuai untuk rehat harian ✿",
+        "subtitle": "cek detail penuh di beg kuning",
+        "textTopPercent": 46
+      }
+    ]
+  },
+  {
+    "outputName": "06_sabtu_pj005_night_reset.mp4",
+    "theme": "flash-deal",
+    "beats": [
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-8cd71a3a.mp4",
+        "startSec": 5.5,
+        "durationSec": 3.5,
+        "textEffect": "pop",
+        "title": "Rehat hujung minggu di rumah ♡",
+        "subtitle": "siap mandi, terus tukar satin",
+        "textTopPercent": 44
+      },
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-271a4242.mp4",
+        "startSec": 0.0,
+        "durationSec": 3.5,
+        "textEffect": "pop",
+        "title": "Royal Black nampak klasik ✦",
+        "subtitle": "kilauan lembut bawah lampu malam",
+        "textTopPercent": 46,
+        "pip": {
+          "src": "missy-pyjamas-bajutidursatin/universeai-3fe9c38a.mp4",
+          "startSec": 0.0,
+          "label": "satin berkilat ✦"
+        }
+      },
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-431c6048.mp4",
+        "startSec": 0.0,
+        "durationSec": 3.5,
+        "textEffect": "pop",
+        "title": "Self-reward ringkas di beg kuning ✿",
+        "subtitle": "pilih warna ikut mood malam",
+        "textTopPercent": 46
+      }
+    ]
+  },
+  {
+    "outputName": "07_ahad_pj005_split_black_wine.mp4",
+    "theme": "girly-editorial",
+    "beats": [
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-271a4242.mp4",
+        "startSec": 5.0,
+        "durationSec": 4.0,
+        "splitSrc": "missy-pyjamas-bajutidursatin/universeai-431c6048.mp4",
+        "splitStartSec": 3.0,
+        "splitLabelA": "Royal Black",
+        "splitLabelB": "Red Wine",
+        "textEffect": "blur-in",
+        "title": "Malam ni pilih Black atau Wine? ✧",
+        "subtitle": "dua-dua nampak elegan",
+        "textTopPercent": 44
+      },
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-233ec7c6.mp4",
+        "startSec": 2.0,
+        "durationSec": 3.5,
+        "textEffect": "blur-in",
+        "title": "Ada saiz L hingga 4XL ♡",
+        "subtitle": "cutting longgar, senang bergerak",
+        "textTopPercent": 45
+      },
+      {
+        "src": "missy-pyjamas-bajutidursatin/universeai-3306091a.mp4",
+        "startSec": 2.5,
+        "durationSec": 3.0,
+        "textEffect": "blur-in",
+        "title": "Cek saiz & warna di beg kuning ✿",
+        "subtitle": "senang pilih ikut berat 40-80kg",
+        "textTopPercent": 46
+      }
+    ]
+  }
+]

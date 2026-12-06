@@ -141,9 +141,16 @@ const THEMES: Record<
   },
 };
 
-const BeatScene: React.FC<{ beat: Beat; themeName: ThemeName }> = ({
+const BeatScene: React.FC<{
+  beat: Beat;
+  themeName: ThemeName;
+  transitionFrames: number;
+  isLast: boolean;
+}> = ({
   beat,
   themeName,
+  transitionFrames,
+  isLast,
 }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
@@ -174,9 +181,13 @@ const BeatScene: React.FC<{ beat: Beat; themeName: ThemeName }> = ({
     ? interpolate(frame, [6, 18], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
     : subPop;
 
+  const exitEnd = isLast
+    ? durationInFrames
+    : Math.max(6, durationInFrames - transitionFrames);
+  const exitStart = Math.max(0, exitEnd - 6);
   const exitOpacity = interpolate(
     frame,
-    [durationInFrames - 6, durationInFrames],
+    [exitStart, exitEnd],
     [1, 0],
     { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
   );
@@ -476,7 +487,12 @@ export const AirinTemplate: React.FC<TimelineProps> = ({
             <TransitionSeries.Sequence
               durationInFrames={Math.round(beat.durationSec * fps)}
             >
-              <BeatScene beat={beat} themeName={theme} />
+              <BeatScene
+                beat={beat}
+                themeName={theme}
+                transitionFrames={transitionFrames}
+                isLast={i === beats.length - 1}
+              />
             </TransitionSeries.Sequence>
             {i < beats.length - 1 && (
               <TransitionSeries.Transition
