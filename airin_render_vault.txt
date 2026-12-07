@@ -372,3 +372,18 @@ Nota Laluan: Dalam `public/missy-pyjamas-nightdress/`, fail semasa disimpan di b
 - `batch2_video_8.mp4` | Dusty Rose | Airin standing living room hair tuck + flat-palm waist caress | Clean Trim: `0.0s - 15.0s` (PASS Full - 3 beats: 0-4.5s hair, 5-10s waist, 10.5-15s hands-free)
 - `batch2_video_9.mp4` | Sage Green | Flat-lay side stretch + palm smooth (7s) | Clean Trim: `0.0s - 7.0s` (PASS Full)
 - `batch2_video_10.mp4` | Sage Green | Flat-lay quick stretch + palm smooth (6s) | Clean Trim: `0.0s - 6.0s` (PASS Full)
+
+================================================================================
+## AUDIT G3 BATCH 3 — MISSY PYJAMAS RIBBED LACE NIGHTDRESS (MANUAL SCAN)
+================================================================================
+
+- `batch3_video_1.mp4` | Sage Green | Flat-lay side stretch + palm smooth on bed | Clean Trim: `0.0s - 6.0s` (PASS Full)
+- `batch3_video_2.mp4` | Blue | Hands-only two-hand stretch on bed | Clean Trim: `0.0s - 6.0s` (PASS Full)
+- `batch3_video_3.mp4` | Sage Green | Airin sitting on bed silent smile | Clean Trim: `4.0s - 6.0s` (TRIM ONLY - skip 0.0s-3.5s talking mouth)
+- `batch3_video_4.mp4` | Purple/Lilac | Hands-only folded stretch on white table (v1) | Clean Trim: `0.0s - 6.0s` (PASS Full)
+- `batch3_video_5.mp4` | Sage Green | Airin sitting on bed front angle silent smile | Clean Trim: `4.0s - 6.0s` (TRIM ONLY - skip 0.0s-3.5s talking mouth; duplicate of batch3_video_6)
+- `batch3_video_6.mp4` | Sage Green | Airin sitting on bed front angle silent smile | Clean Trim: `4.0s - 6.0s` (TRIM ONLY - duplicate of batch3_video_5)
+- `batch3_video_7.mp4` | Purple/Lilac | Hands-only folded stretch on white table (v2) | Clean Trim: `0.0s - 6.0s` (PASS Full)
+- `batch3_video_8.mp4` | Blue | Airin in cream loungewear holding blue dress on wooden hanger | Clean Trim: `0.0s - 6.0s` (PASS Full)
+- `batch3_video_9.mp4` | Sage Green | Airin sitting on bed front angle silent smile (v2) | Clean Trim: `4.0s - 6.0s` (TRIM ONLY - skip 0.0s-3.5s talking mouth)
+- `batch3_video_10.mp4` | Sage Green | Airin with cream cardigan sitting on bed silent smile (3 buttons) | Clean Trim: `4.0s - 7.0s` (TRIM ONLY - skip 0.0s flash frame & 0.5s-3.5s talking mouth)
