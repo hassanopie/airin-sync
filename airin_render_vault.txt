@@ -397,3 +397,19 @@ Nota Laluan: Dalam `public/missy-pyjamas-nightdress/`, fail semasa disimpan di b
 - `batch4_video_3.mp4` | Dusty Rose | Airin wearing dress with cream cardigan fit & stretch | Clean Trim: `0.0s - 4.9s` (PASS Full)
 - `batch4_video_4.mp4` | Dusty Rose | Airin sitting at table with cardigan & cup silent smile | Clean Trim: `3.8s - 4.9s` (TRIM ONLY - skip 0.0s-3.5s talking mouth)
 - `batch4_video_5.mp4` | Dusty Rose | Airin holding wooden hanger in living room | STATUS: DELETE / FAIL (Severe hanger hook facial clipping artifact at 0.5s + talking mouth)
+
+================================================================================
+## AUDIT G3 BATCH 5 — MISSY PYJAMAS SATIN STRIPE (MANUAL SCAN)
+================================================================================
+Nota Laluan: Dalam `public/missy-pyjamas-bajutidursatin/`, terdapat 23 fail semasa (`universeai-*.mp4`, `nexabot-*.mp4`, ID numerik, dan `.mov`; tiada fail bernama literal `satin_video_1.mp4`–`satin_video_10.mp4`).
+
+- `satin_video_1.mp4` | Sage Green (Long Sleeve) | Hands-only flat-lay (stretch + pocket & sleeve caress) | Clean Trim: `0.0s - 15.0s` (PASS Full - 3 beats: 0-3.5s stretch, 4.5-8s pocket, 9-15s sleeve)
+- `satin_video_2.mp4` | Sage Green (Long Sleeve) | Airin full standing before mirror | Clean Trim: `0.0s - 15.0s` (PASS Full)
+- `satin_video_3.mp4` | Sage Green (Long Sleeve) | Airin holding 2 wooden hangers (top + pants set) | Clean Trim: `0.0s - 15.0s` (PASS Full - Hero Set Hook)
+- `satin_video_4.mp4` | Red Wine (Short Sleeve) | Airin standing & side turn in living room | Clean Trim: `0.0s - 15.0s` (PASS Full - 4 beats: 0-5.5s chest/shoulder, 6.5-8.5s standing, 9.5-11s side turn, 11.5-15s smile)
+- `satin_video_5.mp4` | Red Wine (Short Sleeve) | Wooden hanger + hand satin sheen caress | Clean Trim: `0.0s - 15.0s` (PASS Full - 0-5.5s hanger, 6.5-11.5s palm caress)
+- `satin_video_6.mp4` | Red Wine (Short Sleeve) | Airin sitting at marble counter with matcha glass | Clean Trim: `0.0s - 15.0s` (PASS Full)
+- `satin_video_7.mp4` | Luxe Pink (Black Piping) | Hands-only folded satin stretch | Clean Trim: `0.0s - 7.0s` (PASS Full)
+- `satin_video_8.mp4` | Luxe Pink (Black Piping) | Airin sitting at vanity silent smile (v1) | Clean Trim: `4.5s - 7.0s` (TRIM ONLY - skip 0.0s-4.0s talking mouth)
+- `satin_video_9.mp4` | Luxe Pink (Black Piping) | Airin sitting at vanity silent smile (v2) | Clean Trim: `3.5s - 7.0s` (TRIM ONLY - skip 0.0s-3.0s talking mouth)
+- `satin_video_10.mp4` | Red Wine (Long Sleeve) | Neck-down satin drape & bracelet closeup | Clean Trim: `3.0s - 4.9s` (TRIM ONLY - skip 0.0s-2.5s sleeve pinch)
