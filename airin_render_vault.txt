@@ -445,3 +445,31 @@ Render `out/`: 7 fail render disahkan wujud (`dreamtale-satin-mon-variety-197.mp
 - `missypyjamas-bajutidurpolkadot/universeai-e49183ab.mp4` | 196 Chocolate Polka Dot | Airin 3/4 Standing | Clean Trim: `0.5s - 4.0s` & `3.5s - 7.5s` (PASS)
 - `missypyjamas-bajutidurpolkadot/universeai-973a8c48.mp4` | 196 Chocolate Polka Dot | Macro Bukti Kain | Clean Trim: `1.0s - 4.5s` & `5.5s - 8.5s` (PASS)
 - `missypyjamas-bajutidurpolkadot/universeai-c0757f1e.mp4` | 194 Leopard Short Set | Flat-Lay Short Set | Clean Trim: `0.0s - 3.0s` & `4.0s - 8.0s` (PASS)
+
+================================================================================
+## AUDIT G3 BATCH 8 — MISSY PYJAMAS RIBBED LONG SLEEVE BOW (MANUAL SCAN)
+================================================================================
+Pemetaan Fail Sebenar (`public/missypyjamas-bajutidurribbed/` — 9 fail mengikut durasi & saiz):
+- Durasi `4.96s` (untuk `ribbed_ls_video_1`–`6`, susunan saiz):
+  1. `missypyjamas-bajutidurribbed/997786101_1795814347894768.mp4` (4.58 MB)
+  2. `missypyjamas-bajutidurribbed/653666601_1795814262520260.mp4` (4.71 MB)
+  3. `missypyjamas-bajutidurribbed/635042418_1795814303433956.mp4` (4.75 MB)
+  4. `missypyjamas-bajutidurribbed/529871889_1795652332351452.mp4` (6.16 MB)
+  5. `missypyjamas-bajutidurribbed/887559597_1795652378010919.mp4` (6.76 MB)
+  6. `missypyjamas-bajutidurribbed/1064643027_1795652292983231.mp4` (7.44 MB)
+- Durasi `5.97s` (padanan tepat `ribbed_ls_video_9`):
+  7. `missypyjamas-bajutidurribbed/Woman_smiling_on_sofa_a73ab39a_1080p.mp4` (6.07 MB)
+- Durasi `15.04s` (untuk `ribbed_ls_video_7`–`8`, susunan saiz):
+  8. `missypyjamas-bajutidurribbed/universeai-5b5d36fa.mp4` (33.19 MB)
+  9. `missypyjamas-bajutidurribbed/universeai-eff200cb.mp4` (37.04 MB)
+
+Rekod Audit:
+- `ribbed_ls_video_1.mp4` (4.96s group) | Grey (Black Bows) | Airin sitting on floor with Baby & Uteh | Clean Trim: `0.0s - 4.9s` (PASS - Organic Only / Contains Cats)
+- `ribbed_ls_video_2.mp4` (4.96s group) | Black (White Bows) | Airin sitting on floor with Uteh | Clean Trim: `0.0s - 4.9s` (PASS - Organic Only / Contains Cat)
+- `ribbed_ls_video_3.mp4` (4.96s group) | Black (White Bows) | Hands-only macro ribbed fabric stretch & finger smooth | Clean Trim: `0.0s - 4.9s` (PASS Full - Affiliate Ready)
+- `ribbed_ls_video_4.mp4` (4.96s group) | Grey (Black Bows) | Airin sitting on sofa with mug & Uteh | Clean Trim: `0.0s - 4.9s` (PASS - Organic Only / Contains Cat)
+- `ribbed_ls_video_5.mp4` (4.96s group) | Black (White Bows) | Airin sitting on sofa evening lamp with mug & Uteh | Clean Trim: `0.0s - 4.9s` (PASS - Organic Only / Contains Cat)
+- `ribbed_ls_video_6.mp4` (4.96s group) | Grey (Black Bows) | Hands-only macro ribbed fabric stretch & thumb smooth | Clean Trim: `0.0s - 4.9s` (PASS Full - Affiliate Ready)
+- `ribbed_ls_video_7.mp4` (15.04s group) | Burgundy + Grey | Airin wearing Burgundy holding folded Grey top on bed | Clean Trim: `0.0s - 15.0s` (PASS Full - Affiliate Hero / 2-Color Hook)
+- `ribbed_ls_video_8.mp4` (15.04s group) | Burgundy/Maroon | Extreme macro close-up ribbed stretch & finger caress | Clean Trim: `0.0s - 15.0s` (PASS Full - Affiliate Macro / PiP)
+- `ribbed_ls_video_9.mp4` -> `missypyjamas-bajutidurribbed/Woman_smiling_on_sofa_a73ab39a_1080p.mp4` | Burgundy + Grey | Airin wearing Burgundy on sofa with floral mug & folded Grey top | Clean Trim: `0.0s - 5.9s` (PASS Full - Affiliate Ready)
