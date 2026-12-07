@@ -357,3 +357,18 @@ Nota Laluan: Dalam `public/missy-pyjamas-nightdress/`, fail semasa disimpan di b
 - `video_8.mp4` | Dusty Rose | Airin sitting beside sofa | Clean Trim: `0.0s - 2.2s` OR `3.5s - 4.9s` (TRIM - skip 2.5s-3.0s blow kiss)
 - `video_9.mp4` | Purple/Lilac | Airin holding & pointing at ribbed fabric | Clean Trim: `0.0s - 6.0s` (PASS Full)
 - `video_10.mp4` | Sage Green | Airin sitting on bed silent smile | Clean Trim: `4.5s - 7.0s` (TRIM ONLY - skip 0.0s-4.0s talking mouth)
+
+================================================================================
+## AUDIT G3 BATCH 2 — MISSY PYJAMAS RIBBED LACE NIGHTDRESS (MANUAL SCAN)
+================================================================================
+
+- `batch2_video_1.mp4` | Sage Green | Airin sitting on bed silent smile | Clean Trim: `4.5s - 7.0s` (TRIM ONLY - skip 0.0s-4.0s talking mouth)
+- `batch2_video_2.mp4` | Dusty Rose | Wooden hanger sway + hand fabric caress | Clean Trim: `0.0s - 15.0s` (PASS Full - Hanger Hook 0.0s-5.0s + Caress 5.5s-13.5s)
+- `batch2_video_3.mp4` | Blue | Flat-lay dress on bed beside cream cardigan | Clean Trim: `0.0s - 6.0s` (PASS Full - Cover/Establishing)
+- `batch2_video_4.mp4` | Purple/Lilac | Airin holding dress before mirror | Clean Trim: `0.0s - 2.5s` (TRIM ONLY - skip 3.0s-6.0s right strap lace morph)
+- `batch2_video_5.mp4` | Purple/Lilac | Airin wearing dress at vanity silent smile | Clean Trim: `4.0s - 6.0s` (TRIM ONLY - skip 0.0s-3.5s talking mouth)
+- `batch2_video_6.mp4` | Sage Green | Airin sitting on bed closer angle silent smile | Clean Trim: `3.5s - 6.0s` (TRIM ONLY - skip 0.0s-3.0s talking mouth)
+- `batch2_video_7.mp4` | Purple/Lilac | Airin holding dress before mirror silent smile | Clean Trim: `0.0s - 7.0s` (PASS Full)
+- `batch2_video_8.mp4` | Dusty Rose | Airin standing living room hair tuck + flat-palm waist caress | Clean Trim: `0.0s - 15.0s` (PASS Full - 3 beats: 0-4.5s hair, 5-10s waist, 10.5-15s hands-free)
+- `batch2_video_9.mp4` | Sage Green | Flat-lay side stretch + palm smooth (7s) | Clean Trim: `0.0s - 7.0s` (PASS Full)
+- `batch2_video_10.mp4` | Sage Green | Flat-lay quick stretch + palm smooth (6s) | Clean Trim: `0.0s - 6.0s` (PASS Full)
