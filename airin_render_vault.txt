@@ -1,0 +1,342 @@
+# AIRIN RENDER VAULT — Klip .mp4 & Trim Window Bersih
+# Dijana: 2026-12-07
+# Sumber: batches/minggu_1.json, batches/missy-riblace-week1.json, batches/missy-satin-stripe-week1.json
+
+================================================================================
+BATCH: batches/minggu_1.json (7 video)
+================================================================================
+
+Video: 01_isnin_leopard_cute.mp4
+  Produk/Corak : baju-tidur-lingerie-mall/Corak-leopard
+  Tema         : cozy-cute
+  Klip & Trim  :
+    [Beat 1] baju-tidur-lingerie-mall/Corak-leopard/universeai-c351bf14.mp4
+      Trim Window : 0.5s - 3.1s (dur: 2.6s)
+      OST         : "♡ Corak Leopard ♡" | "pilihan corak cantik untuk pakai harian"
+    [Beat 2] baju-tidur-lingerie-mall/Corak-leopard/universeai-bef531d4.mp4
+      Trim Window : 3.5s - 6.6s (dur: 3.1s)
+      OST         : "✦ Cutting longgar ✦" | "lengan paras siku, selesa bergerak"
+    [Beat 3] baju-tidur-lingerie-mall/Corak-leopard/universeai-65c53c7e.mp4
+      Trim Window : 5.0s - 7.6s (dur: 2.6s)
+      OST         : "✿ Kain ringan & sejuk ✿" | "selesa dipakai waktu rehat kat rumah"
+    [Beat 4] baju-tidur-lingerie-mall/Corak-leopard/universeai-a0e4b222.mp4
+      Trim Window : 3.0s - 6.6s (dur: 3.6s)
+      OST         : "✧ Kod Leopard ✧" | "boleh tengok di beg kuning"
+      PiP Klip    : baju-tidur-lingerie-mall/Corak-leopard/universeai-65c53c7e.mp4
+      PiP Trim    : 1.0s - 4.6s (label: "♡ detail kain ♡")
+
+Video: 02_selasa_wavy_editorial.mp4
+  Produk/Corak : baju-tidur-lingerie-mall/corak-wavy
+  Tema         : girly-editorial
+  Klip & Trim  :
+    [Beat 1] baju-tidur-lingerie-mall/corak-wavy/universeai-6ecc2a1d.mp4
+      Trim Window : 0.5s - 3.3s (dur: 2.8s)
+      OST         : "Corak Wavy Minimal" | "gaya ringkas dengan harga mampu milik"
+    [Beat 2] baju-tidur-lingerie-mall/corak-wavy/universeai-8e2683ca.mp4
+      Trim Window : 1.0s - 3.8s (dur: 2.8s)
+      OST         : "Kain flowy & lembut" | "selesa untuk rehat pada waktu malam"
+    [Beat 3] baju-tidur-lingerie-mall/corak-wavy/universeai-fb064f73.mp4
+      Trim Window : 1.0s - 4.4s (dur: 3.4s)
+      OST         : "Kod Wavy" | "cek pilihan di beg kuning"
+      PiP Klip    : baju-tidur-lingerie-mall/corak-wavy/universeai-c351bf14.mp4
+      PiP Trim    : 1.0s - 4.4s (label: "corak lain")
+
+Video: 03_rabu_love_cute.mp4
+  Produk/Corak : baju-tidur-lingerie-mall/corak-love
+  Tema         : cozy-cute
+  Klip & Trim  :
+    [Beat 1] baju-tidur-lingerie-mall/corak-love/universeai-c351bf14.mp4
+      Trim Window : 1.0s - 3.5s (dur: 2.5s)
+      OST         : "♡ Baju tidur comel ♡" | "corak love lembut sedap mata memandang"
+    [Beat 2] baju-tidur-lingerie-mall/corak-love/universeai-bc9b55f9.mp4
+      Trim Window : 0.5s - 3.7s (dur: 3.2s)
+      OST         : "✿ Ringan & selesa ✿" | "sesuai pakai santai di rumah"
+    [Beat 3] baju-tidur-lingerie-mall/corak-love/universeai-cdd016cb.mp4
+      Trim Window : 0.5s - 4.0s (dur: 3.5s)
+      OST         : "✧ Kod Love ✧" | "lihat detail penuh di beg kuning"
+      PiP Klip    : baju-tidur-lingerie-mall/corak-love/universeai-bc9b55f9.mp4
+      PiP Trim    : 2.0s - 5.5s (label: "♡ comel kan ♡")
+
+Video: 04_khamis_heart_flash.mp4
+  Produk/Corak : baju-tidur-lingerie-mall/corak-heart
+  Tema         : flash-deal
+  Klip & Trim  :
+    [Beat 1] baju-tidur-lingerie-mall/corak-heart/universeai-c351bf14.mp4
+      Trim Window : 0.5s - 3.1s (dur: 2.6s)
+      OST         : "✦ Corak Heart ✦" | "antara corak kegemaran untuk pakai harian"
+    [Beat 2] baju-tidur-lingerie-mall/corak-heart/universeai-5acf8eb6.mp4
+      Trim Window : 0.5s - 3.9s (dur: 3.4s)
+      OST         : "♡ Cutting selesa ♡" | "kain ringan, sesuai dengan cuaca kita"
+    [Beat 3] baju-tidur-lingerie-mall/corak-heart/universeai-5acf8eb6.mp4
+      Trim Window : 3.5s - 6.7s (dur: 3.2s)
+      OST         : "✧ Kod Heart ✧" | "cek harga terkini di beg kuning"
+      PiP Klip    : baju-tidur-lingerie-mall/corak-heart/universeai-c351bf14.mp4
+      PiP Trim    : 1.5s - 4.7s (label: "pilihan corak")
+
+Video: 05_jumaat_leopard_editorial.mp4
+  Produk/Corak : baju-tidur-lingerie-mall/Corak-leopard
+  Tema         : girly-editorial
+  Klip & Trim  :
+    [Beat 1] baju-tidur-lingerie-mall/Corak-leopard/universeai-bef531d4.mp4
+      Trim Window : 1.8s - 4.6s (dur: 2.8s)
+      OST         : "Sleepwear Aesthetic" | "pakai kat rumah pun nampak kemas"
+    [Beat 2] baju-tidur-lingerie-mall/Corak-leopard/universeai-65c53c7e.mp4
+      Trim Window : 1.0s - 3.5s (dur: 2.5s)
+      OST         : "Material lembut" | "ringan & flowy untuk waktu rehat"
+    [Beat 3] baju-tidur-lingerie-mall/Corak-leopard/universeai-a0e4b222.mp4
+      Trim Window : 3.0s - 6.5s (dur: 3.5s)
+      OST         : "Kod Leopard" | "tekan beg kuning untuk lihat saiz"
+      PiP Klip    : baju-tidur-lingerie-mall/Corak-leopard/universeai-c351bf14.mp4
+      PiP Trim    : 1.0s - 4.5s (label: "corak lain")
+
+Video: 06_sabtu_wavy_flash.mp4
+  Produk/Corak : baju-tidur-lingerie-mall/corak-wavy
+  Tema         : flash-deal
+  Klip & Trim  :
+    [Beat 1] baju-tidur-lingerie-mall/corak-wavy/universeai-c351bf14.mp4
+      Trim Window : 0.5s - 3.0s (dur: 2.5s)
+      OST         : "✦ Set Baju Tidur ✦" | "pilihan corak cantik & harga mampu milik"
+    [Beat 2] baju-tidur-lingerie-mall/corak-wavy/universeai-fb064f73.mp4
+      Trim Window : 0.5s - 3.5s (dur: 3.0s)
+      OST         : "♡ Corak Wavy ♡" | "warna neutral, nampak kemas dipakai"
+    [Beat 3] baju-tidur-lingerie-mall/corak-wavy/universeai-6ecc2a1d.mp4
+      Trim Window : 1.5s - 4.9s (dur: 3.4s)
+      OST         : "✧ Kod Wavy ✧" | "cek harga & saiz di beg kuning"
+      PiP Klip    : baju-tidur-lingerie-mall/corak-wavy/universeai-8e2683ca.mp4
+      PiP Trim    : 1.0s - 4.4s (label: "detail kain")
+
+Video: 07_ahad_love_editorial.mp4
+  Produk/Corak : baju-tidur-lingerie-mall/corak-love
+  Tema         : girly-editorial
+  Klip & Trim  :
+    [Beat 1] baju-tidur-lingerie-mall/corak-love/universeai-cdd016cb.mp4
+      Trim Window : 0.5s - 3.3s (dur: 2.8s)
+      OST         : "Cozy Sunday" | "baju tidur selesa untuk pakai harian"
+    [Beat 2] baju-tidur-lingerie-mall/corak-love/universeai-bc9b55f9.mp4
+      Trim Window : 1.0s - 3.8s (dur: 2.8s)
+      OST         : "Cutting longgar" | "kain ringan & selesa bergerak"
+    [Beat 3] baju-tidur-lingerie-mall/corak-love/universeai-cdd016cb.mp4
+      Trim Window : 2.5s - 5.9s (dur: 3.4s)
+      OST         : "Kod Love" | "dapatkan di beg kuning"
+      PiP Klip    : baju-tidur-lingerie-mall/corak-love/universeai-c351bf14.mp4
+      PiP Trim    : 0.5s - 3.9s (label: "corak lain")
+
+================================================================================
+BATCH: batches/missy-riblace-week1.json (7 video)
+================================================================================
+
+Video: missy-riblace-01-isnin.mp4
+  Produk/Corak : missy-pyjamas-nightdress/purple
+  Tema         : cozy-cute
+  Klip & Trim  :
+    [Beat 1] missy-pyjamas-nightdress/purple/universeai-794adbc9.mp4
+      Trim Window : 0.0s - 3.0s (dur: 3.0s)
+      OST         : "Baju tidur warna lembut ♡" | "Banyak pilihan warna lawa"
+    [Beat 2] missy-pyjamas-nightdress/purple/universeai-0dff2f48.mp4
+      Trim Window : 0.5s - 3.5s (dur: 3.0s)
+      OST         : "Potongan mini kemas" | "Lace sedondon & 2 butang"
+    [Beat 3] missy-pyjamas-nightdress/purple/universeai-4326966b.mp4
+      Trim Window : 0.5s - 3.5s (dur: 3.0s)
+      OST         : "Kain ribbed memeri ✿" | "Rasa lembut & selesa pakai"
+    [Beat 4] missy-pyjamas-nightdress/purple/universeai-49d7a2b4.mp4
+      Trim Window : 1.5s - 4.0s (dur: 2.5s)
+      OST         : "Harga mampu milik" | "Cek detail dekat beg kuning ✦"
+
+Video: missy-riblace-02-selasa.mp4
+  Produk/Corak : missy-pyjamas-nightdress/sagegreen
+  Tema         : girly-editorial
+  Klip & Trim  :
+    [Beat 1] missy-pyjamas-nightdress/sagegreen/universeai-1751a079.mp4
+      Trim Window : 1.5s - 5.0s (dur: 3.5s)
+      OST         : "Cutting kemas ikut badan ✦" | "Kain ribbed lembut & memeri"
+    [Beat 2] missy-pyjamas-nightdress/redwine/universeai-2d533e64.mp4
+      Trim Window : 0.0s - 3.0s (dur: 3.0s)
+      OST         : "Lapis dengan cardigan" | "Nampak sopan & selesa ♡"
+      PiP Klip    : missy-pyjamas-nightdress/purple/universeai-4326966b.mp4
+      PiP Trim    : 8.5s - 11.5s (label: "kain memeri ♡")
+    [Beat 3] missy-pyjamas-nightdress/redwine/universeai-fe2cfc51.mp4
+      Trim Window : 0.5s - 4.5s (dur: 4.0s)
+      OST         : "Berbaloi buat tukar ganti" | "Cek warna dekat beg kuning ✧"
+
+Video: missy-riblace-03-rabu.mp4
+  Produk/Corak : missy-pyjamas-nightdress/purple
+  Tema         : cozy-cute
+  Klip & Trim  :
+    [Beat 1] missy-pyjamas-nightdress/purple/universeai-3840deec.mp4
+      Trim Window : 0.5s - 3.3s (dur: 2.8s)
+      OST         : "Tips nampak kemas di rumah ✿" | "Pilih baju tidur yang selesa"
+    [Beat 2] missy-pyjamas-nightdress/purple/universeai-49d7a2b4.mp4
+      Trim Window : 8.0s - 11.0s (dur: 3.0s)
+      OST         : "Depan suami pun comel ♡" | "Ringan & sedap buat tidur"
+    [Beat 3] missy-pyjamas-nightdress/purple/universeai-4326966b.mp4
+      Trim Window : 8.5s - 11.5s (dur: 3.0s)
+      OST         : "Lace lembut & kemas" | "Kain ribbed jenis ringan"
+    [Beat 4] missy-pyjamas-nightdress/purple/universeai-0dff2f48.mp4
+      Trim Window : 6.0s - 8.2s (dur: 2.2s)
+      OST         : "Link ada dekat beg kuning" | "Boleh pilih warna kegemaran ✦"
+
+Video: missy-riblace-04-khamis.mp4
+  Produk/Corak : missy-pyjamas-nightdress/purple
+  Tema         : flash-deal
+  Klip & Trim  :
+    [Beat 1] missy-pyjamas-nightdress/purple/universeai-3840deec.mp4
+      Trim Window : 5.5s - 8.5s (dur: 3.0s)
+      OST         : "Antara baju tidur ramai suka ✧" | "Design simple tapi cantik"
+    [Beat 2] missy-pyjamas-nightdress/purple/universeai-794adbc9.mp4
+      Trim Window : 5.5s - 8.5s (dur: 3.0s)
+      OST         : "Pilihan warna menarik" | "Purple, Sage, Wine, Black"
+    [Beat 3] missy-pyjamas-nightdress/redwine/universeai-2d533e64.mp4
+      Trim Window : 6.5s - 10.3s (dur: 3.8s)
+      OST         : "Cek harga terkini" | "Terus tekan beg kuning ♡"
+      PiP Klip    : missy-pyjamas-nightdress/purple/universeai-4326966b.mp4
+      PiP Trim    : 0.5s - 4.3s (label: "ribbed lembut")
+
+Video: missy-riblace-05-jumaat.mp4
+  Produk/Corak : missy-pyjamas-nightdress/purple
+  Tema         : girly-editorial
+  Klip & Trim  :
+    [Beat 1] missy-pyjamas-nightdress/purple/universeai-4326966b.mp4
+      Trim Window : 0.5s - 3.5s (dur: 3.0s)
+      OST         : "Tengok tekstur kain dia ✿" | "Ribbed lembut & memeri"
+    [Beat 2] missy-pyjamas-nightdress/redwine/universeai-fe2cfc51.mp4
+      Trim Window : 4.5s - 7.7s (dur: 3.2s)
+      OST         : "Perincian lace kemas" | "Sedondon dari tali ke bawah"
+    [Beat 3] missy-pyjamas-nightdress/sagegreen/universeai-1751a079.mp4
+      Trim Window : 8.0s - 12.0s (dur: 4.0s)
+      OST         : "Selesa pakai waktu malam" | "Detail dekat beg kuning ✦"
+
+Video: missy-riblace-06-sabtu.mp4
+  Produk/Corak : missy-pyjamas-nightdress/redwine
+  Tema         : flash-deal
+  Klip & Trim  :
+    [Beat 1] missy-pyjamas-nightdress/redwine/universeai-fe2cfc51.mp4
+      Trim Window : 0.5s - 3.5s (dur: 3.0s)
+      OST         : "Baju tidur vibes kemas ✦" | "Harga sangat berpatutan"
+    [Beat 2] missy-pyjamas-nightdress/black/universeai-9e944772.mp4
+      Trim Window : 0.0s - 3.2s (dur: 3.2s)
+      OST         : "Self-reward hujung minggu ♡" | "Warna hitam nampak elegan"
+    [Beat 3] missy-pyjamas-nightdress/black/universeai-9e944772.mp4
+      Trim Window : 5.5s - 9.5s (dur: 4.0s)
+      OST         : "Boleh cek saiz & warna" | "Klik beg kuning di bawah ✧"
+      PiP Klip    : missy-pyjamas-nightdress/purple/universeai-4326966b.mp4
+      PiP Trim    : 8.5s - 12.5s (label: "kain lembut ♡")
+
+Video: missy-riblace-07-ahad.mp4
+  Produk/Corak : missy-pyjamas-nightdress/dustyrose
+  Tema         : girly-editorial
+  Klip & Trim  :
+    [Beat 1] missy-pyjamas-nightdress/dustyrose/universeai-76e419d1.mp4
+      Trim Window : 3.0s - 6.5s (dur: 3.5s)
+      OST         : "Team Dusty Pink atau Blue? ✿" | "Dua-dua warna lembut sangat"
+    [Beat 2] missy-pyjamas-nightdress/dustyrose/universeai-76e419d1.mp4
+      Trim Window : 7.5s - 10.8s (dur: 3.3s)
+      OST         : "Lace & butang kemas" | "Senang nak pilih ikut mood"
+    [Beat 3] missy-pyjamas-nightdress/purple/universeai-49d7a2b4.mp4
+      Trim Window : 1.5s - 5.0s (dur: 3.5s)
+      OST         : "Komen warna fav korang ♡" | "Link dekat beg kuning ✦"
+
+================================================================================
+BATCH: batches/missy-satin-stripe-week1.json (7 video)
+================================================================================
+
+Video: 01_isnin_pj005_variety_hero.mp4
+  Produk/Corak : missy-pyjamas-bajutidursatin/universeai-7507beed.mp4
+  Tema         : cozy-cute
+  Klip & Trim  :
+    [Beat 1] missy-pyjamas-bajutidursatin/universeai-7507beed.mp4
+      Trim Window : 1.8s - 5.0s (dur: 3.2s)
+      OST         : "5 pilihan warna satin ♡" | "tengok mana satu masuk jiwa"
+    [Beat 2] missy-pyjamas-bajutidursatin/universeai-ece5a6c9.mp4
+      Trim Window : 2.5s - 6.0s (dur: 3.5s)
+      OST         : "Dark Blue pilihan ramai ✦" | "jalur satin kemas, lengan pendek"
+    [Beat 3] missy-pyjamas-bajutidursatin/universeai-b57eef1c.mp4
+      Trim Window : 0.5s - 4.3s (dur: 3.8s)
+      OST         : "Selesa pakai santai di rumah ✿" | "cek pilihan warna di beg kuning"
+
+Video: 02_selasa_pj005_fit_cutting.mp4
+  Produk/Corak : missy-pyjamas-bajutidursatin/universeai-233ec7c6.mp4
+  Tema         : girly-editorial
+  Klip & Trim  :
+    [Beat 1] missy-pyjamas-bajutidursatin/universeai-233ec7c6.mp4
+      Trim Window : 2.0s - 6.0s (dur: 4.0s)
+      OST         : "Cutting longgar, selesa bergerak ✧" | "saiz L hingga 4XL (40-80kg)"
+    [Beat 2] missy-pyjamas-bajutidursatin/universeai-3fe9c38a.mp4
+      Trim Window : 0.0s - 3.5s (dur: 3.5s)
+      OST         : "Kain satin ringan & beralun ♡" | "tak rasa rimas bila baring"
+    [Beat 3] missy-pyjamas-bajutidursatin/universeai-b57eef1c.mp4
+      Trim Window : 6.5s - 10.0s (dur: 3.5s)
+      OST         : "Cek saiz terkini di beg kuning ✿" | "pilih ikut keselesaan sendiri"
+
+Video: 03_rabu_pj005_realtalk_cozy.mp4
+  Produk/Corak : missy-pyjamas-bajutidursatin/universeai-8cd71a3a.mp4
+  Tema         : cozy-cute
+  Klip & Trim  :
+    [Beat 1] missy-pyjamas-bajutidursatin/universeai-8cd71a3a.mp4
+      Trim Window : 0.5s - 4.0s (dur: 3.5s)
+      OST         : "Duduk rumah pun nak rasa kemas ♡" | "baju tidur cantik, mood pun tenang"
+    [Beat 2] missy-pyjamas-bajutidursatin/universeai-3306091a.mp4
+      Trim Window : 0.0s - 3.5s (dur: 3.5s)
+      OST         : "Luxe Pink ni nampak lembut ✿" | "sesuai untuk vibe pagi santai"
+    [Beat 3] missy-pyjamas-bajutidursatin/universeai-b57eef1c.mp4
+      Trim Window : 0.5s - 4.5s (dur: 4.0s)
+      OST         : "Harga mampu milik di beg kuning ✦" | "boleh simpan buat tukar-tukar"
+      PiP Klip    : missy-pyjamas-bajutidursatin/universeai-3fe9c38a.mp4
+      PiP Trim    : 0.0s - 4.0s (label: "kain lembut ♡")
+
+Video: 04_khamis_pj005_split_blue_emerald.mp4
+  Produk/Corak : missy-pyjamas-bajutidursatin/universeai-b57eef1c.mp4
+  Tema         : flash-deal
+  Klip & Trim  :
+    [Beat 1] missy-pyjamas-bajutidursatin/universeai-b57eef1c.mp4
+      Trim Window : 0.5s - 4.5s (dur: 4.0s)
+      OST         : "Team Dark Blue atau Emerald? ✦" | "komen pilihan korang di bawah"
+    [Beat 2] missy-pyjamas-bajutidursatin/universeai-bd3d5430.mp4
+      Trim Window : 1.5s - 5.0s (dur: 3.5s)
+      OST         : "Emerald Green ni naik seri ♡" | "kilauan satin lembut & kemas"
+    [Beat 3] missy-pyjamas-bajutidursatin/universeai-7507beed.mp4
+      Trim Window : 10.5s - 13.5s (dur: 3.0s)
+      OST         : "Semua 5 warna ada di beg kuning ✿" | "cek harga terkini sekarang"
+
+Video: 05_jumaat_pj005_macro_fabric.mp4
+  Produk/Corak : missy-pyjamas-bajutidursatin/universeai-3fe9c38a.mp4
+  Tema         : girly-editorial
+  Klip & Trim  :
+    [Beat 1] missy-pyjamas-bajutidursatin/universeai-3fe9c38a.mp4
+      Trim Window : 5.5s - 9.0s (dur: 3.5s)
+      OST         : "Tengok alunan kain satin ni ✧" | "ringan, lembut & licin disentuh"
+    [Beat 2] missy-pyjamas-bajutidursatin/universeai-ece5a6c9.mp4
+      Trim Window : 0.5s - 4.0s (dur: 3.5s)
+      OST         : "Jalur menegak nampak eksklusif ♡" | "butang tonal & poket dada kemas"
+    [Beat 3] missy-pyjamas-bajutidursatin/universeai-bd3d5430.mp4
+      Trim Window : 1.5s - 5.0s (dur: 3.5s)
+      OST         : "Sesuai untuk rehat harian ✿" | "cek detail penuh di beg kuning"
+
+Video: 06_sabtu_pj005_night_reset.mp4
+  Produk/Corak : missy-pyjamas-bajutidursatin/universeai-8cd71a3a.mp4
+  Tema         : flash-deal
+  Klip & Trim  :
+    [Beat 1] missy-pyjamas-bajutidursatin/universeai-8cd71a3a.mp4
+      Trim Window : 5.5s - 9.0s (dur: 3.5s)
+      OST         : "Rehat hujung minggu di rumah ♡" | "siap mandi, terus tukar satin"
+    [Beat 2] missy-pyjamas-bajutidursatin/universeai-271a4242.mp4
+      Trim Window : 0.0s - 3.5s (dur: 3.5s)
+      OST         : "Royal Black nampak klasik ✦" | "kilauan lembut bawah lampu malam"
+      PiP Klip    : missy-pyjamas-bajutidursatin/universeai-3fe9c38a.mp4
+      PiP Trim    : 0.0s - 3.5s (label: "satin berkilat ✦")
+    [Beat 3] missy-pyjamas-bajutidursatin/universeai-431c6048.mp4
+      Trim Window : 0.0s - 3.5s (dur: 3.5s)
+      OST         : "Self-reward ringkas di beg kuning ✿" | "pilih warna ikut mood malam"
+
+Video: 07_ahad_pj005_split_black_wine.mp4
+  Produk/Corak : missy-pyjamas-bajutidursatin/universeai-271a4242.mp4
+  Tema         : girly-editorial
+  Klip & Trim  :
+    [Beat 1] missy-pyjamas-bajutidursatin/universeai-271a4242.mp4
+      Trim Window : 5.0s - 9.0s (dur: 4.0s)
+      OST         : "Malam ni pilih Black atau Wine? ✧" | "dua-dua nampak elegan"
+    [Beat 2] missy-pyjamas-bajutidursatin/universeai-233ec7c6.mp4
+      Trim Window : 2.0s - 5.5s (dur: 3.5s)
+      OST         : "Ada saiz L hingga 4XL ♡" | "cutting longgar, senang bergerak"
+    [Beat 3] missy-pyjamas-bajutidursatin/universeai-3306091a.mp4
+      Trim Window : 2.5s - 5.5s (dur: 3.0s)
+      OST         : "Cek saiz & warna di beg kuning ✿" | "senang pilih ikut berat 40-80kg"
