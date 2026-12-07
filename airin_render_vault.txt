@@ -340,3 +340,20 @@ Video: 07_ahad_pj005_split_black_wine.mp4
     [Beat 3] missy-pyjamas-bajutidursatin/universeai-3306091a.mp4
       Trim Window : 2.5s - 5.5s (dur: 3.0s)
       OST         : "Cek saiz & warna di beg kuning ✿" | "senang pilih ikut berat 40-80kg"
+
+
+================================================================================
+## AUDIT G3 BATCH 1 — MISSY PYJAMAS RIBBED LACE NIGHTDRESS (MANUAL SCAN)
+================================================================================
+Nota Laluan: Dalam `public/missy-pyjamas-nightdress/`, fail semasa disimpan di bawah `purple/`, `black/`, `redwine/`, `sagegreen/`, `dustyrose/`, dan `oldervideo/` (tiada fail bernama literal `video_1.mp4`–`video_10.mp4`).
+
+- `video_1.mp4` | Brown/Rust | Hands-only stretch | Clean Trim: `0.0s - 4.9s` (PASS Full)
+- `video_2.mp4` | Dusty Rose | Airin standing counter with cup | Clean Trim: `0.0s - 4.9s` (PASS Full)
+- `video_3.mp4` | Brown/Rust | Airin on bed with Uteh & folded dress | Clean Trim: `0.0s - 4.9s` (PASS Full - Organic/Uteh)
+- `video_4.mp4` | Purple/Lilac | Airin with cream cardigan & cup on bed | Clean Trim: `0.0s - 4.9s` (PASS Full)
+- `video_5.mp4` | Sage Green + Purple | Flat-lay 2 folded dresses on bed | Clean Trim: `0.0s - 4.9s` (PASS Full - Variety Hook/Cover)
+- `video_6.mp4` | Purple/Lilac | Hands-only stretch test on bed | Clean Trim: `0.0s - 4.9s` (PASS Full)
+- `video_7.mp4` | Brown/Rust | Airin holding folded dress | Clean Trim: `0.0s - 4.9s` (PASS Full)
+- `video_8.mp4` | Dusty Rose | Airin sitting beside sofa | Clean Trim: `0.0s - 2.2s` OR `3.5s - 4.9s` (TRIM - skip 2.5s-3.0s blow kiss)
+- `video_9.mp4` | Purple/Lilac | Airin holding & pointing at ribbed fabric | Clean Trim: `0.0s - 6.0s` (PASS Full)
+- `video_10.mp4` | Sage Green | Airin sitting on bed silent smile | Clean Trim: `4.5s - 7.0s` (TRIM ONLY - skip 0.0s-4.0s talking mouth)
