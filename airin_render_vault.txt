@@ -497,3 +497,20 @@ Pemetaan Fail Sebenar (`public/missypyjamas-bajutidurlongsleeve/`):
 - `missypyjamas-bajutidurlongsleeve/out03_floral_maroon.mp4` | Floral Maroon | Airin standing living room (hair tuck, flat-palm stomach touch, side profile) | Clean Trim: `0.0s - 12.9s` (PASS Full)
 - `missypyjamas-bajutidurlongsleeve/out04_blue_bear.mp4` | Blue Bear | Airin standing hallway (hands-free, cheek touch, side profile) | Clean Trim: `0.0s - 13.0s` (PASS Full)
 - `missypyjamas-bajutidurlongsleeve/out05_cream_longsleeve.mp4` | Cream Floral Long Sleeve | Airin standing bedroom (collarbone/hair touch, side turn, over-shoulder smile) | Clean Trim: `0.0s - 13.0s` (PASS Full)
+
+================================================================================
+## AUDIT G3 BATCH 11 (FINAL) — BAKI 10 FAIL LINGERIE MALL & SATIN STRIPE (100% PUBLIC FOLDER VERIFIED)
+================================================================================
+
+- `baju-tidur-lingerie-mall/627efba12de940048713e6a7c8a6de2b.mov` | Red Hearts + Pink Lily | 3-Beat Pre-Edited Combo (Standing + Flat-lay + Seated) | Clean Trim: `0.0s - 21.8s` (PASS Full - MUTE AUDIO)
+- `baju-tidur-lingerie-mall/nexabot-b61875fa9d96c6de.mp4` | Pink Lily Floral | Airin 3/4 standing in bedroom | Clean Trim: `2.5s - 5.0s` & `7.0s - 10.5s` (TRIM ONLY - skip hem touches at 0-2s, 5.5-6.5s, 11-15s)
+- `baju-tidur-lingerie-mall/nexabot-4d3823860cdf6243 2.mp4` | Pink Lily Floral | Hands-only flat-lay full set on bed | Clean Trim: `0.0s - 15.0s` (PASS Full)
+- `baju-tidur-lingerie-mall/nexabot-9d7b70ba2dbae091.mp4` | Red Hearts | Airin full standing in bedroom | Clean Trim: `0.0s - 7.0s` & `9.0s - 14.5s` (TRIM ONLY - skip 7.5-8.5s hem pinch)
+- `baju-tidur-lingerie-mall/nexabot-b2400d684995aa8b.mp4` | Red Hearts | Airin sitting on bed silent smile | Clean Trim: `0.0s - 15.0s` (PASS Full)
+- `baju-tidur-lingerie-mall/nexabot-78420fff97cbcca2.mp4` | Pink Lily Floral | Airin sitting on bed silent smile | Clean Trim: `0.0s - 15.0s` (PASS Full)
+- `baju-tidur-lingerie-mall/nexabot-069733930a2507ea.mp4` | Red Hearts + Pink Lily | Hands-only 2-design folded stack | Clean Trim: `0.0s - 15.0s` (PASS Full - Variety Hook/Cover)
+- `missy-pyjamas-bajutidursatin/560484102_1795276737899328.mp4` | Red Wine Satin Stripe (Long Sleeve) | Airin sitting on bed silent smile | Clean Trim: `0.0s - 4.9s` (PASS Full)
+- `missy-pyjamas-bajutidursatin/238715049_1795276695977513.mp4` | Red Wine Satin Stripe (Long Sleeve) | Airin waist-up standing | Clean Trim: `0.0s - 1.5s` & `4.0s - 4.9s` (TRIM ONLY - skip 2.0-3.5s collar-edge pinch)
+- `missy-pyjamas-bajutidursatin/8fc65b7e2dd341a6b9f8f1ad02fb52ce.mov` | Sage Green Satin Stripe | DELETED / FAIL Compliance (Burned-in text + emojis + overclaim)
+
+Nota Pengesahan Akhir: 129 / 129 fail bersih dalam `public/` merentasi 6 folder produk telah 100% diaudit G3 frame-by-frame.
