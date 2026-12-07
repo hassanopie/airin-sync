@@ -387,3 +387,13 @@ Nota Laluan: Dalam `public/missy-pyjamas-nightdress/`, fail semasa disimpan di b
 - `batch3_video_8.mp4` | Blue | Airin in cream loungewear holding blue dress on wooden hanger | Clean Trim: `0.0s - 6.0s` (PASS Full)
 - `batch3_video_9.mp4` | Sage Green | Airin sitting on bed front angle silent smile (v2) | Clean Trim: `4.0s - 6.0s` (TRIM ONLY - skip 0.0s-3.5s talking mouth)
 - `batch3_video_10.mp4` | Sage Green | Airin with cream cardigan sitting on bed silent smile (3 buttons) | Clean Trim: `4.0s - 7.0s` (TRIM ONLY - skip 0.0s flash frame & 0.5s-3.5s talking mouth)
+
+================================================================================
+## AUDIT G3 BATCH 4 (FINAL) — MISSY PYJAMAS RIBBED LACE NIGHTDRESS (MANUAL SCAN)
+================================================================================
+
+- `batch4_video_1.mp4` | Purple/Lilac | Airin holding dress before mirror silent smile | Clean Trim: `3.8s - 5.2s` (TRIM ONLY - skip 0.0s-3.5s talking mouth)
+- `batch4_video_2.mp4` | Dusty Rose | Hands-only white marble macro (strap stretch + chest stretch + palm smooth) | Clean Trim: `0.0s - 15.0s` (PASS Full - 3 beats: 0.5-5s, 5.5-10s, 10.5-15s)
+- `batch4_video_3.mp4` | Dusty Rose | Airin wearing dress with cream cardigan fit & stretch | Clean Trim: `0.0s - 4.9s` (PASS Full)
+- `batch4_video_4.mp4` | Dusty Rose | Airin sitting at table with cardigan & cup silent smile | Clean Trim: `3.8s - 4.9s` (TRIM ONLY - skip 0.0s-3.5s talking mouth)
+- `batch4_video_5.mp4` | Dusty Rose | Airin holding wooden hanger in living room | STATUS: DELETE / FAIL (Severe hanger hook facial clipping artifact at 0.5s + talking mouth)
