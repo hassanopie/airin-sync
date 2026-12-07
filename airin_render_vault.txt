@@ -473,3 +473,18 @@ Rekod Audit:
 - `ribbed_ls_video_7.mp4` (15.04s group) | Burgundy + Grey | Airin wearing Burgundy holding folded Grey top on bed | Clean Trim: `0.0s - 15.0s` (PASS Full - Affiliate Hero / 2-Color Hook)
 - `ribbed_ls_video_8.mp4` (15.04s group) | Burgundy/Maroon | Extreme macro close-up ribbed stretch & finger caress | Clean Trim: `0.0s - 15.0s` (PASS Full - Affiliate Macro / PiP)
 - `ribbed_ls_video_9.mp4` -> `missypyjamas-bajutidurribbed/Woman_smiling_on_sofa_a73ab39a_1080p.mp4` | Burgundy + Grey | Airin wearing Burgundy on sofa with floral mug & folded Grey top | Clean Trim: `0.0s - 5.9s` (PASS Full - Affiliate Ready)
+
+================================================================================
+## AUDIT G3 BATCH 9 — MISSY PYJAMAS CARTOON & FLORAL SET (MANUAL SCAN)
+================================================================================
+Pemetaan Fail Sebenar (`public/missypyjamas-bajutidurlongsleeve/`):
+- `batch9_video_1.mp4` -> `missypyjamas-bajutidurlongsleeve/668760590_1796166471291305.mp4` / `529221572_1796166425171044.mp4` (4.96s) | Black Bear | Hands-only flat-lay on bed (pull + palm smooth) | Clean Trim: `0.0s - 4.9s` (PASS Full)
+- `batch9_video_2.mp4` -> `missypyjamas-bajutidurlongsleeve/529221572_1796166425171044.mp4` / `668760590_1796166471291305.mp4` (4.96s) | Black Bear | Airin full standing in bedroom (hands-free + hair tuck) | Clean Trim: `0.0s - 4.9s` (PASS Full)
+- `batch9_video_3.mp4` -> `missypyjamas-bajutidurlongsleeve/nexabot-2277732189c84ed2 2.mp4` (15.04s) | Black Bear | Airin sitting on living room sofa | Clean Trim: `0.0s - 15.0s` (PASS Full)
+- `batch9_video_4.mp4` -> `missypyjamas-bajutidurlongsleeve/out01_beige_rose_combo.mp4` (14.00s) | Beige Rose | Pre-edited Multi-Cut Combo v1 (Flat-lay + Neck-Down Mirror) | Clean Trim: `0.0s - 14.0s` (PASS Full - Pre-Cut)
+- `batch9_video_5.mp4` -> `missypyjamas-bajutidurlongsleeve/out02_black_bear_combo.mp4` (13.77s) | Black Bear | Pre-edited Multi-Cut Combo v1 (Wooden Hanger + Seated Airin) | Clean Trim: `0.0s - 13.7s` (PASS Full - Pre-Cut)
+- `batch9_video_6.mp4` -> `missypyjamas-bajutidurlongsleeve/out06_pink_hearts.mp4` (12.10s) | Pink Hearts | Airin sitting by night lamp (cheek, shoulder, hair tuck) | Clean Trim: `0.0s - 12.1s` (PASS Full)
+- `batch9_video_7.mp4` -> `missypyjamas-bajutidurlongsleeve/out07_mustard_bear.mp4` (12.40s) | Mustard Bear | Airin sitting on grey sofa (lap, window gaze, smile) | Clean Trim: `0.0s - 12.4s` (PASS Full)
+- `batch9_video_8.mp4` -> `missypyjamas-bajutidurlongsleeve/out08_bw_toile.mp4` (12.43s) | B&W Toile | Airin medium standing shot | Clean Trim: `1.0s - 7.0s` & `8.0s - 12.4s` (TRIM - skip 0.0-0.5s & 7.5s hem pinch)
+- `batch9_video_9.mp4` -> `missypyjamas-bajutidurlongsleeve/out09_beige_rose_v2_105x.mp4` (13.80s) | Beige Rose | Pre-edited Multi-Cut Combo v2 (Mirror + Flat-lay) | Clean Trim: `0.0s - 13.8s` (PASS Full - Pre-Cut)
+- `batch9_video_10.mp4` -> `missypyjamas-bajutidurlongsleeve/out10_black_bear_v2_105x.mp4` (13.67s) | Black Bear | Pre-edited Multi-Cut Combo v2 (Seated Airin + Wooden Hanger) | Clean Trim: `0.0s - 13.6s` (PASS Full - Pre-Cut)
