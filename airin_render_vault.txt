@@ -428,3 +428,20 @@ Nota Laluan: Dalam `public/baju-tidur-lingerie-mall/`, terdapat 22 fail `.mp4` s
 - `lingerie_video_7.mp4` | Maroon Ribbon | Macro folded fabric palm smooth & layer lift on bed | Clean Trim: `0.0s - 15.0s` (PASS Full)
 - `lingerie_video_8.mp4` | Maroon Ribbon | Airin sitting on living room sofa | Clean Trim: `0.0s - 15.0s` (PASS Full)
 - `lingerie_video_9.mp4` | Maroon Ribbon | Flat-lay full pajama set on living room sofa | Clean Trim: `0.0s - 15.0s` (PASS Full - Cover/Hook)
+
+================================================================================
+## AUDIT G3 BATCH 7 — DREAMTALE SATIN & POLKA DOT (194–197 — VERIFIED G3 10/10 PASS)
+================================================================================
+Pengesahan Laluan: Kesemua 10/10 fail disahkan wujud tepat di `public/missypyjamas-bajutidurpolkadot/`.
+Render `out/`: 7 fail render disahkan wujud (`dreamtale-satin-mon-variety-197.mp4`, `dreamtale-satin-tue-fit-197.mp4`, `dreamtale-satin-wed-cozy-195.mp4`, `dreamtale-satin-thu-split-197vs196.mp4`, `dreamtale-satin-fri-macro-196.mp4`, `dreamtale-satin-sat-nightreset-195-194.mp4`, `dreamtale-satin-sun-split-qa.mp4`).
+
+- `missypyjamas-bajutidurpolkadot/universeai-25c690b6.mp4` | 194–197 Variety Rack (4 Corak) | Clean Trim: `0.0s - 1.0s` & `4.5s - 8.0s` (PASS)
+- `missypyjamas-bajutidurpolkadot/universeai-c4aec69a.mp4` | 194–197 Folded Stack Flat-Lay (4 Corak) | Clean Trim: `0.0s - 2.0s` & `5.0s - 7.5s` (PASS)
+- `missypyjamas-bajutidurpolkadot/universeai-2b8bf4c6.mp4` | 197 Olive Burgundy Stripe | Airin 3/4 Standing | Clean Trim: `0.5s - 3.0s` & `5.0s - 9.0s` (PASS)
+- `missypyjamas-bajutidurpolkadot/universeai-f34a35df.mp4` | 197 Olive Burgundy Stripe | Neck-Down Fit Reveal | Clean Trim: `0.5s - 3.0s` & `5.0s - 9.0s` (PASS + Callouts: topPercent 18, 42, 66)
+- `missypyjamas-bajutidurpolkadot/universeai-4578954b.mp4` | 197 Olive Burgundy Stripe | Macro Bukti Kain | Clean Trim: `0.5s - 3.5s` & `5.5s - 9.0s` (PASS)
+- `missypyjamas-bajutidurpolkadot/universeai-7712a194.mp4` | 195 Red Pink Stripe | Hanger Showcase | Clean Trim: `0.0s - 1.0s` & `2.0s - 4.5s` (PASS)
+- `missypyjamas-bajutidurpolkadot/universeai-ee0cec4f.mp4` | 195 Red Pink Stripe | Airin Seated Cozy | Clean Trim: `0.5s - 4.0s` & `4.5s - 8.5s` (PASS)
+- `missypyjamas-bajutidurpolkadot/universeai-e49183ab.mp4` | 196 Chocolate Polka Dot | Airin 3/4 Standing | Clean Trim: `0.5s - 4.0s` & `3.5s - 7.5s` (PASS)
+- `missypyjamas-bajutidurpolkadot/universeai-973a8c48.mp4` | 196 Chocolate Polka Dot | Macro Bukti Kain | Clean Trim: `1.0s - 4.5s` & `5.5s - 8.5s` (PASS)
+- `missypyjamas-bajutidurpolkadot/universeai-c0757f1e.mp4` | 194 Leopard Short Set | Flat-Lay Short Set | Clean Trim: `0.0s - 3.0s` & `4.0s - 8.0s` (PASS)
