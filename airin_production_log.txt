@@ -1,1 +1,22 @@
 YYYY-MM-DD | Hari | SKU | Angle | Format | Status | Nota QA / Filter
+2026-12-06 | Isnin | PJ005-SatinStripe | Variety Hero (5 warna) | Silent 9:16 cozy-cute (pop, 1.15x hook) | RENDERED (Pending G3 QA) | Lulus render (0 ralat/404); 15.53 MB; 01_isnin_pj005_variety_hero.mp4
+2026-12-06 | Selasa | PJ005-SatinStripe | Fit & Cutting (L-4XL) | Silent 9:16 girly-editorial (blur-in, 0.8x, 2 callouts) | RENDERED (Pending G3 QA) | Lulus render (0 ralat/404); 17.58 MB; 02_selasa_pj005_fit_cutting.mp4
+2026-12-06 | Rabu | PJ005-SatinStripe | Realtalk Cozy | Silent 9:16 cozy-cute (pop, PiP) | RENDERED (Pending G3 QA) | Lulus render (0 ralat/404); 17.71 MB; 03_rabu_pj005_realtalk_cozy.mp4
+2026-12-06 | Khamis | PJ005-SatinStripe | Split Dark Blue vs Emerald | Silent 9:16 flash-deal (pop, split-screen) | RENDERED (Pending G3 QA) | Lulus render (0 ralat/404); 14.77 MB; 04_khamis_pj005_split_blue_emerald.mp4
+2026-12-06 | Jumaat | PJ005-SatinStripe | Macro Fabric & Drape | Silent 9:16 girly-editorial (blur-in, 0.8x) | RENDERED (Pending G3 QA) | Lulus render (0 ralat/404); 16.57 MB; 05_jumaat_pj005_macro_fabric.mp4
+2026-12-06 | Sabtu | PJ005-SatinStripe | Night Reset (Royal Black) | Silent 9:16 flash-deal (pop, PiP) | RENDERED (Pending G3 QA) | Lulus render (0 ralat/404); 14.63 MB; 06_sabtu_pj005_night_reset.mp4
+2026-12-06 | Ahad | PJ005-SatinStripe | Split Black vs Red Wine | Silent 9:16 girly-editorial (blur-in, split-screen) | RENDERED (Pending G3 QA) | Lulus render (0 ralat/404); 16.20 MB; 07_ahad_pj005_split_black_wine.mp4
+2026-12-07 | Isnin | Dreamtale-Satin-197 | Variety Showcase (4 corak & 197 Olive) | Silent 9:16 cozy-cute (pop, 1.15x, PiP) | READY | G3 10/10 PASS; 19.70 MB; dreamtale-satin-mon-variety-197.mp4
+2026-12-08 | Selasa | Dreamtale-Satin-197 | Fit & Cutting Reveal (197 Olive) | Silent 9:16 girly-editorial (blur-in, 0.8x, 3 callouts) | READY | G3 10/10 PASS; 18.52 MB; dreamtale-satin-tue-fit-197.mp4
+2026-12-09 | Rabu | Dreamtale-Satin-195 | Cozy Homewear (195 Red Pink) | Silent 9:16 cozy-cute (pop, PiP) | READY | G3 10/10 PASS; 16.33 MB; dreamtale-satin-wed-cozy-195.mp4
+2026-12-10 | Khamis | Dreamtale-Satin-197vs196 | Split Jalur vs Polka Dot (197 Olive vs 196 Choco) | Silent 9:16 flash-deal (pop, split-screen) | READY | G3 10/10 PASS; 22.00 MB; dreamtale-satin-thu-split-197vs196.mp4
+2026-12-11 | Jumaat | Dreamtale-Satin-196 | Macro Bukti Kain (196 Choco) | Silent 9:16 girly-editorial (blur-in, 0.8x) | READY | G3 10/10 PASS; 18.71 MB; dreamtale-satin-fri-macro-196.mp4
+2026-12-12 | Sabtu | Dreamtale-Satin-195-194 | Night Reset (195 Red Pink & 194 Leopard Short Set) | Silent 9:16 flash-deal (pop, PiP) | READY | G3 10/10 PASS; 31.90 MB; dreamtale-satin-sat-nightreset-195-194.mp4
+2026-12-13 | Ahad | Dreamtale-Satin-Multi | Split Q&A Kain Satin (195 vs 196) | Silent 9:16 girly-editorial (blur-in, split-screen) | READY | G3 10/10 PASS; 19.42 MB; dreamtale-satin-sun-split-qa.mp4
+2026-12-07 | Isnin | PJ-MS05 | Variety & Floral Mint (5 corak + tips saiz) | Silent 9:16 cozy-cute (pop, 1.15x hook, PiP) | READY | G3 10/10 PASS (0 ralat/404); 22.83 MB; 01_isnin_pjms05_variety_floral.mp4
+2026-12-07 | Selasa | PJ-MS05 | Fit & Callouts (Floral Mint, Olive Stripe, B&W Toile LS) | Silent 9:16 girly-editorial (blur-in, 0.85x, 3 callouts, PiP) | READY | G3 10/10 PASS (callout #3 dilaras topPercent 58 elak tindih OST); 19.47 MB; 02_selasa_pjms05_fit_callouts.mp4
+2026-12-07 | Rabu | PJ-MS05 | Cozy Homewear (Design C Dusty Blue Polka) | Silent 9:16 cozy-cute (pop, PiP) | READY | G3 10/10 PASS (0 ralat/404); 19.31 MB; 03_rabu_pjms05_cozy_blue.mp4
+2026-12-07 | Khamis | PJ-MS05 | Split Floral Mint vs Olive Stripe | Silent 9:16 flash-deal (pop, split-screen) | READY | G3 10/10 PASS (0 ralat/404); 22.91 MB; 04_khamis_pjms05_split_compare.mp4
+2026-12-07 | Jumaat | PJ-MS05 | Macro Tekstur Satin & Jahitan | Silent 9:16 girly-editorial (blur-in, 0.85x) | READY | G3 10/10 PASS (0 ralat/404); 19.71 MB; 05_jumaat_pjms05_macro_fabric.mp4
+2026-12-07 | Sabtu | PJ-MS05 | Night Reset (Magenta Leopard & Design B Lengan Panjang) | Silent 9:16 flash-deal (pop, PiP) | READY | G3 10/10 PASS (0 ralat/404); 23.48 MB; 06_sabtu_pjms05_night_reset.mp4
+2026-12-07 | Ahad | PJ-MS05 | Split Q&A Lengan Pendek vs Panjang & Nota Saiz (+1 Saiz) | Silent 9:16 girly-editorial (blur-in, split-screen) | READY | G3 10/10 PASS (0 ralat/404); 24.95 MB; 07_ahad_pjms05_split_qa_size.mp4

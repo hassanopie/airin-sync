@@ -1,0 +1,309 @@
+[
+  {
+    "outputName": "01_isnin_pjms05_variety_floral.mp4",
+    "fps": 30,
+    "theme": "cozy-cute",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-306b039c.mp4",
+        "startSec": 0.0,
+        "durationSec": 2.8,
+        "playbackRate": 1.15,
+        "textEffect": "pop",
+        "title": "♡ 5 Corak Satin Kilat ♡",
+        "subtitle": "pilihan corak cantik untuk pakai harian",
+        "textTopPercent": 45
+      },
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-d075bb20.mp4",
+        "startSec": 0.5,
+        "durationSec": 3.4,
+        "textEffect": "pop",
+        "title": "✦ Design A Floral Mint ✦",
+        "subtitle": "kain satin ringan, lembut & sejuk",
+        "textTopPercent": 45
+      },
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-78db1e9a.mp4",
+        "startSec": 5.0,
+        "durationSec": 3.0,
+        "textEffect": "pop",
+        "title": "✿ Alunan Kain Lembut ✿",
+        "subtitle": "selesa dipakai waktu rehat di rumah",
+        "textTopPercent": 45
+      },
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-d075bb20.mp4",
+        "startSec": 11.0,
+        "durationSec": 3.2,
+        "textEffect": "pop",
+        "title": "✧ Tips Pilih Saiz ✧",
+        "subtitle": "ambil +1 saiz jika suka cutting longgar",
+        "textTopPercent": 45,
+        "pip": {
+          "src": "missypyjamas-bajutidursatinpremium/universeai-4600e403.mp4",
+          "startSec": 0.5,
+          "label": "♡ pilihan corak ♡"
+        }
+      }
+    ]
+  },
+  {
+    "outputName": "02_selasa_pjms05_fit_callouts.mp4",
+    "fps": 30,
+    "theme": "girly-editorial",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-e97b6e83.mp4",
+        "startSec": 3.5,
+        "durationSec": 3.5,
+        "playbackRate": 0.85,
+        "textEffect": "blur-in",
+        "title": "Potongan Kemas & Ringan",
+        "subtitle": "kain satin beralun, tak rasa rimas",
+        "textTopPercent": 46,
+        "callouts": [
+          {
+            "text": "Kolar Satin Lembut",
+            "topPercent": 18,
+            "leftPercent": 6,
+            "pointRight": true,
+            "startSec": 0.3,
+            "endSec": 1.6
+          },
+          {
+            "text": "Lengan Pendek Selesa",
+            "topPercent": 32,
+            "leftPercent": 6,
+            "pointRight": true,
+            "startSec": 1.1,
+            "endSec": 2.4
+          },
+          {
+            "text": "Cutting Longgar +1 Saiz",
+            "topPercent": 58,
+            "leftPercent": 6,
+            "pointRight": true,
+            "startSec": 1.9,
+            "endSec": 3.3
+          }
+        ]
+      },
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-291fc4fa.mp4",
+        "startSec": 3.5,
+        "durationSec": 3.3,
+        "textEffect": "blur-in",
+        "title": "Design L Olive Stripe",
+        "subtitle": "jalur menegak nampak kemas di rumah",
+        "textTopPercent": 46
+      },
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-b16e4255.mp4",
+        "startSec": 2.5,
+        "durationSec": 3.4,
+        "textEffect": "blur-in",
+        "title": "Ada Lengan Pendek & Panjang",
+        "subtitle": "cek pilihan saiz & corak di beg kuning",
+        "textTopPercent": 46,
+        "pip": {
+          "src": "missypyjamas-bajutidursatinpremium/universeai-3920a6cf.mp4",
+          "startSec": 3.0,
+          "label": "tekstur satin"
+        }
+      }
+    ]
+  },
+  {
+    "outputName": "03_rabu_pjms05_cozy_blue.mp4",
+    "fps": 30,
+    "theme": "cozy-cute",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-d7c8ddc3.mp4",
+        "startSec": 0.5,
+        "durationSec": 3.4,
+        "textEffect": "pop",
+        "title": "♡ Duduk Rumah Pun Kemas ♡",
+        "subtitle": "baju tidur selesa, mood pun tenang",
+        "textTopPercent": 45
+      },
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-d7c8ddc3.mp4",
+        "startSec": 6.5,
+        "durationSec": 3.4,
+        "textEffect": "pop",
+        "title": "✿ Design C Dusty Blue ✿",
+        "subtitle": "corak bintik ringkas & lembut di kulit",
+        "textTopPercent": 45,
+        "pip": {
+          "src": "missypyjamas-bajutidursatinpremium/universeai-4600e403.mp4",
+          "startSec": 2.0,
+          "label": "♡ 4 corak lawa ♡"
+        }
+      },
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-d075bb20.mp4",
+        "startSec": 4.5,
+        "durationSec": 3.6,
+        "textEffect": "pop",
+        "title": "✧ Harga Mampu Milik ✧",
+        "subtitle": "boleh simpan buat tukar-ganti harian",
+        "textTopPercent": 45
+      }
+    ]
+  },
+  {
+    "outputName": "04_khamis_pjms05_split_compare.mp4",
+    "fps": 30,
+    "theme": "flash-deal",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-d075bb20.mp4",
+        "startSec": 0.5,
+        "durationSec": 3.8,
+        "splitSrc": "missypyjamas-bajutidursatinpremium/universeai-291fc4fa.mp4",
+        "splitStartSec": 3.5,
+        "textEffect": "pop",
+        "title": "✦ Team Floral atau Stripe? ✦",
+        "subtitle": "komen pilihan corak korang di bawah",
+        "textTopPercent": 45
+      },
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-3920a6cf.mp4",
+        "startSec": 3.0,
+        "durationSec": 3.4,
+        "textEffect": "pop",
+        "title": "♡ Satin Kilat Lembut ♡",
+        "subtitle": "kain ringan & sejuk untuk cuaca kita",
+        "textTopPercent": 45
+      },
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-306b039c.mp4",
+        "startSec": 8.5,
+        "durationSec": 3.4,
+        "textEffect": "pop",
+        "title": "✧ Semua Corak di Beg Kuning ✧",
+        "subtitle": "disarankan ambil +1 saiz untuk longgar",
+        "textTopPercent": 45
+      }
+    ]
+  },
+  {
+    "outputName": "05_jumaat_pjms05_macro_fabric.mp4",
+    "fps": 30,
+    "theme": "girly-editorial",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-78db1e9a.mp4",
+        "startSec": 5.0,
+        "durationSec": 3.5,
+        "playbackRate": 0.85,
+        "textEffect": "blur-in",
+        "title": "Tekstur Satin Ringan",
+        "subtitle": "licin, lembut & tidak mudah berkedut",
+        "textTopPercent": 46
+      },
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-3920a6cf.mp4",
+        "startSec": 5.5,
+        "durationSec": 3.3,
+        "textEffect": "blur-in",
+        "title": "Jahitan & Butang Kemas",
+        "subtitle": "nampak eksklusif walaupun pakaian rumah",
+        "textTopPercent": 46
+      },
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-291fc4fa.mp4",
+        "startSec": 9.0,
+        "durationSec": 3.4,
+        "textEffect": "blur-in",
+        "title": "Selesa Sepanjang Malam",
+        "subtitle": "lihat pilihan penuh di beg kuning",
+        "textTopPercent": 46
+      }
+    ]
+  },
+  {
+    "outputName": "06_sabtu_pjms05_night_reset.mp4",
+    "fps": 30,
+    "theme": "flash-deal",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-67178bb6.mp4",
+        "startSec": 3.2,
+        "durationSec": 3.5,
+        "textEffect": "pop",
+        "title": "♡ Night Reset Hujung Minggu ♡",
+        "subtitle": "siap mandi malam, terus tukar satin",
+        "textTopPercent": 45
+      },
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-b16e4255.mp4",
+        "startSec": 7.0,
+        "durationSec": 3.5,
+        "textEffect": "pop",
+        "title": "✦ Design B Lengan Panjang ✦",
+        "subtitle": "pilihan sesuai untuk bilik beraircond",
+        "textTopPercent": 45,
+        "pip": {
+          "src": "missypyjamas-bajutidursatinpremium/universeai-78db1e9a.mp4",
+          "startSec": 1.5,
+          "label": "✦ kain sejuk ✦"
+        }
+      },
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-67178bb6.mp4",
+        "startSec": 9.5,
+        "durationSec": 3.4,
+        "textEffect": "pop",
+        "title": "✧ Self-Reward Ringkas ✧",
+        "subtitle": "cek harga terkini di beg kuning",
+        "textTopPercent": 45
+      }
+    ]
+  },
+  {
+    "outputName": "07_ahad_pjms05_split_qa_size.mp4",
+    "fps": 30,
+    "theme": "girly-editorial",
+    "transitionFrames": 6,
+    "beats": [
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-d7c8ddc3.mp4",
+        "startSec": 1.0,
+        "durationSec": 3.8,
+        "splitSrc": "missypyjamas-bajutidursatinpremium/universeai-b16e4255.mp4",
+        "splitStartSec": 7.5,
+        "textEffect": "blur-in",
+        "title": "Lengan Pendek atau Panjang?",
+        "subtitle": "dua-dua pilihan ada dalam katalog sama",
+        "textTopPercent": 45
+      },
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-e97b6e83.mp4",
+        "startSec": 0.8,
+        "durationSec": 3.4,
+        "textEffect": "blur-in",
+        "title": "Nota Saiz Sebelum Checkout",
+        "subtitle": "cutting agak ngam, pilih +1 saiz ya",
+        "textTopPercent": 45
+      },
+      {
+        "src": "missypyjamas-bajutidursatinpremium/universeai-4600e403.mp4",
+        "startSec": 0.5,
+        "durationSec": 3.3,
+        "textEffect": "blur-in",
+        "title": "Pilih Corak Kegemaran",
+        "subtitle": "tekan beg kuning untuk semak carta saiz",
+        "textTopPercent": 45
+      }
+    ]
+  }
+]

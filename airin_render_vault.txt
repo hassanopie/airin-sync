@@ -1,6 +1,6 @@
 # AIRIN RENDER VAULT — Klip .mp4 & Trim Window Bersih
 # Dijana: 2026-12-07
-# Sumber: batches/minggu_1.json, batches/missy-riblace-week1.json, batches/missy-satin-stripe-week1.json
+# Sumber: batches/minggu_1.json, batches/missy-riblace-week1.json, batches/missy-satin-stripe-week1.json, batches/missy-satinkilat-week1.json
 
 ================================================================================
 BATCH: batches/minggu_1.json (7 video)
@@ -529,3 +529,136 @@ Rekod Audit:
 - `heart_cami_video_2.mp4` | 3 Colors (Pink-Black, White-Blue, White-Black) | Hands-only 3-color flat-lay on bed | Clean Trim: `0.0s - 6.5s` & `10.5s - 14.5s` (TRIM ONLY - skip 7.0s-10.0s AI fabric morphing artifact; Variety Hook/Cover)
 - `heart_cami_video_3.mp4` | Pink (Black Hearts) | Airin sitting upright on bed silent smile | Clean Trim: `0.0s - 14.5s` (PASS Full - recommend waist-up crop / mid-cut)
 - `heart_cami_video_4.mp4` | Pink (Black Hearts) | Airin seated -> lying down on bed | Clean Trim: `0.0s - 2.0s` ONLY (STRICT TRIM / FILTER GUARD - skip 5.5s-14.5s lying-down bed pose in thin-strap cami & shorts)
+
+================================================================================
+BATCH: batches/missy-satinkilat-week1.json (7 video — SKU PJ-MS05)
+================================================================================
+Produk        : Missy Pyjamas Satin Kilat Set Baju Tidur Premium (SKU: PJ-MS05)
+Folder Sumber : public/missypyjamas-bajutidursatinpremium/ (10/10 fail .mp4 disahkan wujud)
+Arahan Render : node render-batch.mjs batches/missy-satinkilat-week1.json
+Output Sync   : out/ -> G:\My Drive\airin-sync\out\ (7/7 fail .mp4 siap & lulus G3 QA)
+
+Pemetaan Klip & Tingkap Trim G3 Bersih (10/10 PASS):
+- V01_VarietyRack_5Corak       -> missypyjamas-bajutidursatinpremium/universeai-306b039c.mp4 (15.04s) | Clean Trim: 0.0s - 3.22s (1.15x) & 8.5s - 11.9s (PASS)
+- V02_MacroMarble_OliveStripe  -> missypyjamas-bajutidursatinpremium/universeai-3920a6cf.mp4 (15.04s) | Clean Trim: 3.0s - 6.4s & 5.5s - 8.8s (PASS)
+- V03_NeckDown_FloralMint      -> missypyjamas-bajutidursatinpremium/universeai-e97b6e83.mp4 (15.04s) | Clean Trim: 0.8s - 4.2s & 3.5s - 6.48s (0.85x, Callouts) (PASS)
+- V04_AirinStand_FloralMint    -> missypyjamas-bajutidursatinpremium/universeai-d075bb20.mp4 (15.00s) | Clean Trim: 0.5s - 4.3s, 4.5s - 8.1s & 11.0s - 14.2s (PASS)
+- V05_MacroBed_FloralMint      -> missypyjamas-bajutidursatinpremium/universeai-78db1e9a.mp4 (15.04s) | Clean Trim: 1.5s - 5.0s (PiP) & 5.0s - 8.0s (PASS)
+- V06_AirinSofa_BluePolka      -> missypyjamas-bajutidursatinpremium/universeai-d7c8ddc3.mp4 (15.04s) | Clean Trim: 0.5s - 4.8s & 6.5s - 9.9s (PASS)
+- V07_VarietyFold_4Corak       -> missypyjamas-bajutidursatinpremium/universeai-4600e403.mp4 (15.04s) | Clean Trim: 0.5s - 3.8s & 2.0s - 5.4s (PiP) (PASS)
+- V08_AirinWindow_OliveStripe  -> missypyjamas-bajutidursatinpremium/universeai-291fc4fa.mp4 (15.04s) | Clean Trim: 3.5s - 7.3s & 9.0s - 12.4s (PASS)
+- V09_AirinLamp_MagentaLeopard -> missypyjamas-bajutidursatinpremium/universeai-67178bb6.mp4 (15.04s) | Clean Trim: 3.2s - 6.7s & 9.5s - 12.9s (PASS)
+- V10_AirinStand_BWToile_LS    -> missypyjamas-bajutidursatinpremium/universeai-b16e4255.mp4 (15.04s) | Clean Trim: 2.5s - 5.9s & 7.0s - 11.3s (PASS)
+
+Video: 01_isnin_pjms05_variety_floral.mp4 (22.83 MB)
+  Produk/Corak : PJ-MS05 (5 Corak Rack + Design A Floral Mint)
+  Tema         : cozy-cute | textEffect: pop | textTopPercent: 45 | safeMargin: 165px
+  Klip & Trim  :
+    [Beat 1] missypyjamas-bajutidursatinpremium/universeai-306b039c.mp4
+      Trim Window : 0.0s - 3.22s (dur: 2.8s @ playbackRate 1.15x)
+      OST         : "♡ 5 Corak Satin Kilat ♡" | "pilihan corak cantik untuk pakai harian"
+    [Beat 2] missypyjamas-bajutidursatinpremium/universeai-d075bb20.mp4
+      Trim Window : 0.5s - 3.9s (dur: 3.4s)
+      OST         : "✦ Design A Floral Mint ✦" | "kain satin ringan, lembut & sejuk"
+    [Beat 3] missypyjamas-bajutidursatinpremium/universeai-78db1e9a.mp4
+      Trim Window : 5.0s - 8.0s (dur: 3.0s)
+      OST         : "✿ Alunan Kain Lembut ✿" | "selesa dipakai waktu rehat di rumah"
+    [Beat 4] missypyjamas-bajutidursatinpremium/universeai-d075bb20.mp4
+      Trim Window : 11.0s - 14.2s (dur: 3.2s)
+      OST         : "✧ Tips Pilih Saiz ✧" | "ambil +1 saiz jika suka cutting longgar"
+      PiP Klip    : missypyjamas-bajutidursatinpremium/universeai-4600e403.mp4
+      PiP Trim    : 0.5s - 3.7s (label: "♡ pilihan corak ♡")
+
+Video: 02_selasa_pjms05_fit_callouts.mp4 (19.47 MB)
+  Produk/Corak : PJ-MS05 (Floral Mint Neck-Down + Design L Olive Stripe + Design B B&W Toile LS)
+  Tema         : girly-editorial | textEffect: blur-in | textTopPercent: 46 | safeMargin: 165px
+  Klip & Trim  :
+    [Beat 1] missypyjamas-bajutidursatinpremium/universeai-e97b6e83.mp4
+      Trim Window : 3.5s - 6.48s (dur: 3.5s @ playbackRate 0.85x)
+      OST         : "Potongan Kemas & Ringan" | "kain satin beralun, tak rasa rimas"
+      Callouts    :
+        1) "Kolar Satin Lembut"     | topPercent: 18 | leftPercent: 6 | pointRight: true | 0.3s - 1.6s
+        2) "Lengan Pendek Selesa"   | topPercent: 32 | leftPercent: 6 | pointRight: true | 1.1s - 2.4s
+        3) "Cutting Longgar +1 Saiz"| topPercent: 58 | leftPercent: 6 | pointRight: true | 1.9s - 3.3s (G3 QA lock bawah OST 46%)
+    [Beat 2] missypyjamas-bajutidursatinpremium/universeai-291fc4fa.mp4
+      Trim Window : 3.5s - 6.8s (dur: 3.3s)
+      OST         : "Design L Olive Stripe" | "jalur menegak nampak kemas di rumah"
+    [Beat 3] missypyjamas-bajutidursatinpremium/universeai-b16e4255.mp4
+      Trim Window : 2.5s - 5.9s (dur: 3.4s)
+      OST         : "Ada Lengan Pendek & Panjang" | "cek pilihan saiz & corak di beg kuning"
+      PiP Klip    : missypyjamas-bajutidursatinpremium/universeai-3920a6cf.mp4
+      PiP Trim    : 3.0s - 6.4s (label: "tekstur satin")
+
+Video: 03_rabu_pjms05_cozy_blue.mp4 (19.31 MB)
+  Produk/Corak : PJ-MS05 (Design C Dusty Blue Polka + Design A Floral Mint)
+  Tema         : cozy-cute | textEffect: pop | textTopPercent: 45 | safeMargin: 165px
+  Klip & Trim  :
+    [Beat 1] missypyjamas-bajutidursatinpremium/universeai-d7c8ddc3.mp4
+      Trim Window : 0.5s - 3.9s (dur: 3.4s)
+      OST         : "♡ Duduk Rumah Pun Kemas ♡" | "baju tidur selesa, mood pun tenang"
+    [Beat 2] missypyjamas-bajutidursatinpremium/universeai-d7c8ddc3.mp4
+      Trim Window : 6.5s - 9.9s (dur: 3.4s)
+      OST         : "✿ Design C Dusty Blue ✿" | "corak bintik ringkas & lembut di kulit"
+      PiP Klip    : missypyjamas-bajutidursatinpremium/universeai-4600e403.mp4
+      PiP Trim    : 2.0s - 5.4s (label: "♡ 4 corak lawa ♡")
+    [Beat 3] missypyjamas-bajutidursatinpremium/universeai-d075bb20.mp4
+      Trim Window : 4.5s - 8.1s (dur: 3.6s)
+      OST         : "✧ Harga Mampu Milik ✧" | "boleh simpan buat tukar-ganti harian"
+
+Video: 04_khamis_pjms05_split_compare.mp4 (22.91 MB)
+  Produk/Corak : PJ-MS05 (Split Floral Mint vs Olive Stripe)
+  Tema         : flash-deal | textEffect: pop | textTopPercent: 45 | safeMargin: 165px
+  Klip & Trim  :
+    [Beat 1] Top: missypyjamas-bajutidursatinpremium/universeai-d075bb20.mp4 (0.5s - 4.3s, dur: 3.8s)
+             Btm: missypyjamas-bajutidursatinpremium/universeai-291fc4fa.mp4 (splitStartSec: 3.5s - 7.3s)
+      OST         : "✦ Team Floral atau Stripe? ✦" | "komen pilihan corak korang di bawah"
+    [Beat 2] missypyjamas-bajutidursatinpremium/universeai-3920a6cf.mp4
+      Trim Window : 3.0s - 6.4s (dur: 3.4s)
+      OST         : "♡ Satin Kilat Lembut ♡" | "kain ringan & sejuk untuk cuaca kita"
+    [Beat 3] missypyjamas-bajutidursatinpremium/universeai-306b039c.mp4
+      Trim Window : 8.5s - 11.9s (dur: 3.4s)
+      OST         : "✧ Semua Corak di Beg Kuning ✧" | "disarankan ambil +1 saiz untuk longgar"
+
+Video: 05_jumaat_pjms05_macro_fabric.mp4 (19.71 MB)
+  Produk/Corak : PJ-MS05 (Macro Floral Mint & Olive Stripe)
+  Tema         : girly-editorial | textEffect: blur-in | textTopPercent: 46 | safeMargin: 165px
+  Klip & Trim  :
+    [Beat 1] missypyjamas-bajutidursatinpremium/universeai-78db1e9a.mp4
+      Trim Window : 5.0s - 7.98s (dur: 3.5s @ playbackRate 0.85x)
+      OST         : "Tekstur Satin Ringan" | "licin, lembut & tidak mudah berkedut"
+    [Beat 2] missypyjamas-bajutidursatinpremium/universeai-3920a6cf.mp4
+      Trim Window : 5.5s - 8.8s (dur: 3.3s)
+      OST         : "Jahitan & Butang Kemas" | "nampak eksklusif walaupun pakaian rumah"
+    [Beat 3] missypyjamas-bajutidursatinpremium/universeai-291fc4fa.mp4
+      Trim Window : 9.0s - 12.4s (dur: 3.4s)
+      OST         : "Selesa Sepanjang Malam" | "lihat pilihan penuh di beg kuning"
+
+Video: 06_sabtu_pjms05_night_reset.mp4 (23.48 MB)
+  Produk/Corak : PJ-MS05 (Magenta Leopard + Design B B&W Toile Lengan Panjang)
+  Tema         : flash-deal | textEffect: pop | textTopPercent: 45 | safeMargin: 165px
+  Klip & Trim  :
+    [Beat 1] missypyjamas-bajutidursatinpremium/universeai-67178bb6.mp4
+      Trim Window : 3.2s - 6.7s (dur: 3.5s)
+      OST         : "♡ Night Reset Hujung Minggu ♡" | "siap mandi malam, terus tukar satin"
+    [Beat 2] missypyjamas-bajutidursatinpremium/universeai-b16e4255.mp4
+      Trim Window : 7.0s - 10.5s (dur: 3.5s)
+      OST         : "✦ Design B Lengan Panjang ✦" | "pilihan sesuai untuk bilik beraircond"
+      PiP Klip    : missypyjamas-bajutidursatinpremium/universeai-78db1e9a.mp4
+      PiP Trim    : 1.5s - 5.0s (label: "✦ kain sejuk ✦")
+    [Beat 3] missypyjamas-bajutidursatinpremium/universeai-67178bb6.mp4
+      Trim Window : 9.5s - 12.9s (dur: 3.4s)
+      OST         : "✧ Self-Reward Ringkas ✧" | "cek harga terkini di beg kuning"
+
+Video: 07_ahad_pjms05_split_qa_size.mp4 (24.95 MB)
+  Produk/Corak : PJ-MS05 (Split Lengan Pendek vs Panjang + Nota Saiz +1)
+  Tema         : girly-editorial | textEffect: blur-in | textTopPercent: 45 | safeMargin: 165px
+  Klip & Trim  :
+    [Beat 1] Top: missypyjamas-bajutidursatinpremium/universeai-d7c8ddc3.mp4 (1.0s - 4.8s, dur: 3.8s)
+             Btm: missypyjamas-bajutidursatinpremium/universeai-b16e4255.mp4 (splitStartSec: 7.5s - 11.3s)
+      OST         : "Lengan Pendek atau Panjang?" | "dua-dua pilihan ada dalam katalog sama"
+    [Beat 2] missypyjamas-bajutidursatinpremium/universeai-e97b6e83.mp4
+      Trim Window : 0.8s - 4.2s (dur: 3.4s)
+      OST         : "Nota Saiz Sebelum Checkout" | "cutting agak ngam, pilih +1 saiz ya"
+    [Beat 3] missypyjamas-bajutidursatinpremium/universeai-4600e403.mp4
+      Trim Window : 0.5s - 3.8s (dur: 3.3s)
+      OST         : "Pilih Corak Kegemaran" | "tekan beg kuning untuk semak carta saiz"
