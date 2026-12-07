@@ -413,3 +413,18 @@ Nota Laluan: Dalam `public/missy-pyjamas-bajutidursatin/`, terdapat 23 fail sema
 - `satin_video_8.mp4` | Luxe Pink (Black Piping) | Airin sitting at vanity silent smile (v1) | Clean Trim: `4.5s - 7.0s` (TRIM ONLY - skip 0.0s-4.0s talking mouth)
 - `satin_video_9.mp4` | Luxe Pink (Black Piping) | Airin sitting at vanity silent smile (v2) | Clean Trim: `3.5s - 7.0s` (TRIM ONLY - skip 0.0s-3.0s talking mouth)
 - `satin_video_10.mp4` | Red Wine (Long Sleeve) | Neck-down satin drape & bracelet closeup | Clean Trim: `3.0s - 4.9s` (TRIM ONLY - skip 0.0s-2.5s sleeve pinch)
+
+================================================================================
+## AUDIT G3 BATCH 6 — BAJU TIDUR LINGERIE MALL (LEOPARD & MAROON RIBBON — MANUAL SCAN)
+================================================================================
+Nota Laluan: Dalam `public/baju-tidur-lingerie-mall/`, terdapat 22 fail `.mp4` semasa (9 di root dan 13 dalam sub-folder `corak-heart/`, `Corak-leopard/`, `corak-love/`, `corak-wavy/` menggunakan nama `universeai-*.mp4` dan `nexabot-*.mp4`; tiada fail bernama literal `lingerie_video_1.mp4`–`lingerie_video_9.mp4`).
+
+- `lingerie_video_1.mp4` | Brown Leopard | Hands-only flat-lay on bed (stretch + 2-hand palm smooth) | Clean Trim: `0.0s - 15.0s` (PASS Full)
+- `lingerie_video_2.mp4` | Brown Leopard | Airin sitting on bed silent smile | Clean Trim: `0.0s - 15.0s` (PASS Full)
+- `lingerie_video_3.mp4` | Maroon Ribbon | Airin full standing before mirror (hair, shoulder, side pocket, hands-free) | Clean Trim: `0.0s - 15.0s` (PASS Full)
+- `lingerie_video_4.mp4` | Brown Leopard | Airin standing before mirror | Clean Trim: `5.0s - 15.0s` (TRIM ONLY - skip 2.0s-4.5s hem pinch; 5-15s clean hands-free & shoulder touch)
+- `lingerie_video_5.mp4` | Maroon Ribbon | Airin medium standing shot (side turn, hair, chin touch) | Clean Trim: `0.0s - 15.0s` (PASS Full)
+- `lingerie_video_6.mp4` | Maroon Ribbon | Wooden hanger sway + hand chest & sleeve caress | Clean Trim: `0.0s - 15.0s` (PASS Full - Hanger Hook 0-4s, Caress 4.5-8.5s, Sleeve 9.5-13s)
+- `lingerie_video_7.mp4` | Maroon Ribbon | Macro folded fabric palm smooth & layer lift on bed | Clean Trim: `0.0s - 15.0s` (PASS Full)
+- `lingerie_video_8.mp4` | Maroon Ribbon | Airin sitting on living room sofa | Clean Trim: `0.0s - 15.0s` (PASS Full)
+- `lingerie_video_9.mp4` | Maroon Ribbon | Flat-lay full pajama set on living room sofa | Clean Trim: `0.0s - 15.0s` (PASS Full - Cover/Hook)
