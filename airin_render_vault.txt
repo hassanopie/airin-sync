@@ -488,3 +488,12 @@ Pemetaan Fail Sebenar (`public/missypyjamas-bajutidurlongsleeve/`):
 - `batch9_video_8.mp4` -> `missypyjamas-bajutidurlongsleeve/out08_bw_toile.mp4` (12.43s) | B&W Toile | Airin medium standing shot | Clean Trim: `1.0s - 7.0s` & `8.0s - 12.4s` (TRIM - skip 0.0-0.5s & 7.5s hem pinch)
 - `batch9_video_9.mp4` -> `missypyjamas-bajutidurlongsleeve/out09_beige_rose_v2_105x.mp4` (13.80s) | Beige Rose | Pre-edited Multi-Cut Combo v2 (Mirror + Flat-lay) | Clean Trim: `0.0s - 13.8s` (PASS Full - Pre-Cut)
 - `batch9_video_10.mp4` -> `missypyjamas-bajutidurlongsleeve/out10_black_bear_v2_105x.mp4` (13.67s) | Black Bear | Pre-edited Multi-Cut Combo v2 (Seated Airin + Wooden Hanger) | Clean Trim: `0.0s - 13.6s` (PASS Full - Pre-Cut)
+
+================================================================================
+## AUDIT G3 BATCH 10 (FINAL) — MISSY PYJAMAS LONG SLEEVE & CARTOON SET (REMAINING 4 FILES)
+================================================================================
+
+- `missypyjamas-bajutidurlongsleeve/a280c0c66ef84d77a437c13781c4d04b.mov` | Beige Rose | Burned-in price text ("RM21") + color emoji | STATUS: DELETE / FAIL Compliance (Use clean out01_beige_rose_combo.mp4 / out09_beige_rose_v2_105x.mp4 instead)
+- `missypyjamas-bajutidurlongsleeve/out03_floral_maroon.mp4` | Floral Maroon | Airin standing living room (hair tuck, flat-palm stomach touch, side profile) | Clean Trim: `0.0s - 12.9s` (PASS Full)
+- `missypyjamas-bajutidurlongsleeve/out04_blue_bear.mp4` | Blue Bear | Airin standing hallway (hands-free, cheek touch, side profile) | Clean Trim: `0.0s - 13.0s` (PASS Full)
+- `missypyjamas-bajutidurlongsleeve/out05_cream_longsleeve.mp4` | Cream Floral Long Sleeve | Airin standing bedroom (collarbone/hair touch, side turn, over-shoulder smile) | Clean Trim: `0.0s - 13.0s` (PASS Full)
