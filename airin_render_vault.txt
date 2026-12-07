@@ -514,3 +514,18 @@ Pemetaan Fail Sebenar (`public/missypyjamas-bajutidurlongsleeve/`):
 - `missy-pyjamas-bajutidursatin/8fc65b7e2dd341a6b9f8f1ad02fb52ce.mov` | Sage Green Satin Stripe | DELETED / FAIL Compliance (Burned-in text + emojis + overclaim)
 
 Nota Pengesahan Akhir: 129 / 129 fail bersih dalam `public/` merentasi 6 folder produk telah 100% diaudit G3 frame-by-frame.
+
+================================================================================
+## AUDIT G3 BATCH 12 — RIBBED HEART CAMI & RUFFLE SHORTS SET (MANUAL SCAN)
+================================================================================
+Fail Sebenar dalam `public/Camisole-corak-love/` (4 fail):
+- `Camisole-corak-love/nexabot-cc5833c62e7189b6.mp4`
+- `Camisole-corak-love/nexabot-f5e4cfc5f623c208.mp4`
+- `Camisole-corak-love/nexabot-663dbcba12d65b7d.mp4`
+- `Camisole-corak-love/nexabot-907f23f02db97314.mp4`
+
+Rekod Audit:
+- `heart_cami_video_1.mp4` | Pink (Black Hearts) | Airin standing in bedroom | Clean Trim: `0.0s - 3.5s` & `5.0s - 14.5s` (TRIM ONLY - skip 4.0s-4.5s bottom hem pinch; recommend 3/4 waist-up crop)
+- `heart_cami_video_2.mp4` | 3 Colors (Pink-Black, White-Blue, White-Black) | Hands-only 3-color flat-lay on bed | Clean Trim: `0.0s - 6.5s` & `10.5s - 14.5s` (TRIM ONLY - skip 7.0s-10.0s AI fabric morphing artifact; Variety Hook/Cover)
+- `heart_cami_video_3.mp4` | Pink (Black Hearts) | Airin sitting upright on bed silent smile | Clean Trim: `0.0s - 14.5s` (PASS Full - recommend waist-up crop / mid-cut)
+- `heart_cami_video_4.mp4` | Pink (Black Hearts) | Airin seated -> lying down on bed | Clean Trim: `0.0s - 2.0s` ONLY (STRICT TRIM / FILTER GUARD - skip 5.5s-14.5s lying-down bed pose in thin-strap cami & shorts)
